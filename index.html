@@ -3,885 +3,1380 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sailing X - Coaching mit Wirkung auf See</title>
-    <meta name="description" content="Sailing X verbindet Segeln in Kroatien mit professionellem Coaching für Führungskräfte und Teams: Raum, Zeit und Entwicklung auf See.">
+    <title>SailingX – Coaching auf See für Führungskräfte und Unternehmer | Kroatien</title>
+    <meta name="description" content="Coaching-Törn für Unternehmerinnen, Unternehmer und Führungskräfte: 4–7 Tage auf einer Segelyacht in Kroatien, 4–6 Teilnehmende, Coaching zu deinem Thema. Keine Segelkenntnisse nötig.">
+    <meta name="theme-color" content="#0e2a3b">
+    <link rel="canonical" href="https://sailingx.at/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="de_AT">
+    <meta property="og:site_name" content="SailingX">
+    <meta property="og:title" content="SailingX – Coaching auf See">
+    <meta property="og:description" content="Montagfrüh. Dein Schreibtisch ist derselbe. Dein Blick darauf nicht. Coaching-Törns für Führungskräfte und Unternehmer in Kroatien.">
+    <meta property="og:url" content="https://sailingx.at/">
+    <meta property="og:image" content="https://sailingx.at/images/hero-sonnenuntergang.jpg">
+
+    <link rel="preload" href="fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" as="image" href="images/hero-sonnenuntergang.jpg">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Organization",
+                "@id": "https://sailingx.at/#org",
+                "name": "SailingX",
+                "url": "https://sailingx.at/",
+                "logo": "https://sailingx.at/logo.png",
+                "email": "office@sailingx.at",
+                "parentOrganization": { "@type": "Organization", "name": "LeadingX" }
+            },
+            {
+                "@type": "Service",
+                "name": "Coaching-Törn auf See",
+                "serviceType": "Coaching für Führungskräfte und Unternehmer",
+                "provider": { "@id": "https://sailingx.at/#org" },
+                "areaServed": ["AT", "DE"],
+                "audience": { "@type": "BusinessAudience", "name": "Unternehmerinnen, Unternehmer und Führungskräfte" },
+                "description": "Vier bis sieben Tage auf einer Segelyacht in Kroatien mit Coaching zu deinem Thema. Vier bis sechs Teilnehmende, keine Segelkenntnisse nötig."
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    { "@type": "Question", "name": "Ich habe noch nie gesegelt. Ist das ein Problem?", "acceptedAnswer": { "@type": "Answer", "text": "Nein. Segelkenntnisse brauchst du keine. Du lernst an Bord, was du brauchst, und packst mit an. Die Verantwortung für das Boot liegt bei uns." } },
+                    { "@type": "Question", "name": "Was wird von mir erwartet?", "acceptedAnswer": { "@type": "Answer", "text": "Die Bereitschaft, mitzuarbeiten und dich einzulassen: auf dein Thema, das Coaching und das Leben an Bord." } },
+                    { "@type": "Question", "name": "Was kostet ein Törn?", "acceptedAnswer": { "@type": "Answer", "text": "Die Investition hängt von Dauer, Termin, Crewgröße und gewünschten Leistungen ab. Nach dem Erstgespräch bekommst du eine individuelle Aufstellung." } },
+                    { "@type": "Question", "name": "Kann ich mit meinem Team kommen?", "acceptedAnswer": { "@type": "Answer", "text": "Ja. Für Führungsteams, Vorstände oder Gruppen aus deinem Netzwerk stellen wir einen eigenen Törn mit eigenem Termin zusammen." } }
+                ]
+            }
+        ]
+    }
+    </script>
+
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
+        @font-face {
+            font-family: "Fraunces";
+            src: url("fonts/fraunces-latin-wght-normal.woff2") format("woff2");
+            font-weight: 100 900;
+            font-style: normal;
+            font-display: swap;
+        }
+        @font-face {
+            font-family: "Fraunces";
+            src: url("fonts/fraunces-latin-wght-italic.woff2") format("woff2");
+            font-weight: 100 900;
+            font-style: italic;
+            font-display: swap;
+        }
+        @font-face {
+            font-family: "Inter";
+            src: url("fonts/inter-latin-wght-normal.woff2") format("woff2");
+            font-weight: 100 900;
+            font-style: normal;
+            font-display: swap;
         }
 
-        html {
-            scroll-behavior: smooth;
-            scroll-padding-top: 80px;
+        :root {
+            --navy: #0e2a3b;
+            --navy-2: #163b50;
+            --navy-soft: #2a4a5c;
+            --teal: #2c8c96;
+            --teal-light: #6cc0c6;
+            --teal-wash: #e7f2f2;
+            --sand: #f6f2eb;
+            --sand-2: #ece5d8;
+            --gold: #d29b3c;
+            --gold-dark: #b9832a;
+            --ink: #1d2b33;
+            --muted: #5d6c75;
+            --line: #dde3e5;
+            --white: #ffffff;
+            --serif: "Fraunces", Georgia, "Times New Roman", serif;
+            --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+            --radius: 14px;
+            --header-h: 76px;
+            --wrap: 1180px;
         }
+
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 10px); }
 
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            color: #333;
+            font-family: var(--sans);
+            font-size: 1.0625rem;
+            line-height: 1.7;
+            color: var(--ink);
+            background: var(--white);
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
         }
 
-        img {
-            max-width: 100%;
-            display: block;
+        img { display: block; max-width: 100%; height: auto; }
+        a { color: inherit; }
+
+        .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 28px; }
+        .section { padding: 110px 0; }
+
+        .kicker {
+            display: inline-block;
+            font-size: 0.78rem;
+            font-weight: 600;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--teal);
+            margin-bottom: 18px;
         }
 
-        /* Header */
-        header {
-            background: linear-gradient(135deg, #4a90a4 0%, #5ba3b5 100%);
-            color: white;
-            padding: 1rem 2rem;
-            position: fixed;
-            width: 100%;
-            top: 0;
-            z-index: 1000;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        h1, h2, h3 {
+            font-family: var(--serif);
+            font-weight: 500;
+            color: var(--navy);
+            line-height: 1.15;
+            letter-spacing: -0.01em;
         }
 
-        .header-content {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
+        h2 { font-size: clamp(2rem, 3.6vw, 2.9rem); margin-bottom: 24px; }
+        h3 { font-size: 1.4rem; margin-bottom: 10px; }
 
-        .brand {
-            display: flex;
+        .lead { font-size: 1.2rem; line-height: 1.7; color: var(--navy-soft); max-width: 680px; }
+
+        p + p { margin-top: 1em; }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
             align-items: center;
             gap: 10px;
-        }
-
-        .brand img {
-            height: 50px;
-            width: auto;
-            margin-right: 10px;
-        }
-
-        .brand span {
+            font-family: var(--sans);
             font-size: 1rem;
-            letter-spacing: 1px;
-        }
-
-        nav a {
-            color: white;
+            font-weight: 600;
             text-decoration: none;
-            margin-left: 2rem;
+            padding: 15px 28px;
+            border-radius: 999px;
+            border: 1.5px solid transparent;
+            transition: background-color .25s, color .25s, border-color .25s, transform .25s, box-shadow .25s;
+            cursor: pointer;
+            white-space: nowrap;
+        }
+        .btn:hover { transform: translateY(-2px); }
+        .btn-gold { background: var(--gold); color: var(--navy); }
+        .btn-gold:hover { background: #e0ab4e; box-shadow: 0 10px 24px rgba(210,155,60,.35); }
+        .btn-navy { background: var(--navy); color: var(--white); }
+        .btn-navy:hover { background: var(--navy-2); box-shadow: 0 10px 24px rgba(14,42,59,.25); }
+        .btn-ghost { border-color: rgba(255,255,255,.55); color: var(--white); }
+        .btn-ghost:hover { background: rgba(255,255,255,.12); border-color: var(--white); }
+        .btn-outline { border-color: var(--navy); color: var(--navy); }
+        .btn-outline:hover { background: var(--navy); color: var(--white); }
+        .btn .arrow { transition: transform .25s; }
+        .btn:hover .arrow { transform: translateX(3px); }
+
+        :focus-visible { outline: 3px solid var(--teal-light); outline-offset: 3px; border-radius: 6px; }
+
+        /* Header */
+        .site-header {
+            position: fixed;
+            inset: 0 0 auto 0;
+            height: var(--header-h);
+            z-index: 100;
+            background: rgba(255,255,255,.94);
+            backdrop-filter: saturate(160%) blur(12px);
+            -webkit-backdrop-filter: saturate(160%) blur(12px);
+            border-bottom: 1px solid rgba(14,42,59,.08);
+        }
+        .site-header .wrap { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+        .brand { display: flex; align-items: center; gap: 14px; text-decoration: none; }
+        .brand img { height: 46px; width: auto; }
+        .brand-tag {
+            font-size: .72rem;
+            letter-spacing: .16em;
+            text-transform: uppercase;
+            color: var(--muted);
+            border-left: 1px solid var(--line);
+            padding-left: 14px;
+            line-height: 1.3;
+        }
+        .main-nav { display: flex; align-items: center; gap: 30px; }
+        .main-nav a {
+            text-decoration: none;
+            font-size: .95rem;
             font-weight: 500;
-            transition: opacity 0.3s;
+            color: var(--navy);
+            position: relative;
         }
-
-        nav a:hover {
-            opacity: 0.8;
+        .main-nav a:not(.btn)::after {
+            content: "";
+            position: absolute;
+            left: 0; right: 0; bottom: -6px;
+            height: 2px;
+            background: var(--teal);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform .25s;
         }
+        .main-nav a:not(.btn):hover::after { transform: scaleX(1); }
+        .main-nav .btn { padding: 11px 22px; font-size: .92rem; }
+        .main-nav .btn-navy { color: var(--white); }
 
-        /* Hero Section */
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: 0;
+            width: 44px; height: 44px;
+            cursor: pointer;
+            color: var(--navy);
+        }
+        .nav-toggle span, .nav-toggle span::before, .nav-toggle span::after {
+            display: block; width: 24px; height: 2px; background: currentColor; position: relative; margin: 0 auto;
+            transition: transform .25s, background-color .25s;
+        }
+        .nav-toggle span::before, .nav-toggle span::after { content: ""; position: absolute; left: 0; }
+        .nav-toggle span::before { top: -7px; }
+        .nav-toggle span::after { top: 7px; }
+        .nav-open .nav-toggle span { background: transparent; }
+        .nav-open .nav-toggle span::before { transform: translateY(7px) rotate(45deg); }
+        .nav-open .nav-toggle span::after { transform: translateY(-7px) rotate(-45deg); }
+
+        /* Hero */
         .hero {
             position: relative;
-            margin-top: 82px;
-            min-height: calc(100vh - 82px);
+            min-height: 100svh;
+            padding: calc(var(--header-h) + 60px) 0 0;
             display: flex;
             flex-direction: column;
-            align-items: center;
-            justify-content: flex-start;
-            text-align: center;
-            color: white;
-            padding: 12vh 2rem 4rem;
+            color: var(--white);
+            background: var(--navy);
+            overflow: hidden;
+        }
+        .hero-bg {
+            position: absolute; inset: 0;
+            background: url("images/hero-sonnenuntergang.jpg") 62% 62% / cover no-repeat;
+        }
+        .hero-bg::after {
+            content: "";
+            position: absolute; inset: 0;
             background:
-                linear-gradient(180deg, rgba(15,35,50,0.55) 0%, rgba(15,35,50,0.25) 45%, rgba(15,35,50,0.15) 70%, rgba(15,35,50,0.45) 100%),
-                url('images/hero-sonnenuntergang.jpg') center 60% / cover no-repeat;
+                linear-gradient(90deg, rgba(10,30,43,.86) 0%, rgba(10,30,43,.62) 38%, rgba(10,30,43,.12) 70%, rgba(10,30,43,0) 100%),
+                linear-gradient(180deg, rgba(10,30,43,.0) 55%, rgba(10,30,43,.75) 100%);
         }
-
+        .hero .wrap { position: relative; flex: 1; display: flex; flex-direction: column; justify-content: center; width: 100%; }
+        .hero .kicker { color: var(--teal-light); }
         .hero h1 {
-            font-size: 3rem;
-            margin-bottom: 1rem;
-            font-weight: 700;
-            text-shadow: 0 2px 12px rgba(0,0,0,0.35);
+            color: var(--white);
+            font-size: clamp(2.6rem, 5.4vw, 4.4rem);
+            font-weight: 400;
+            line-height: 1.08;
+            max-width: 980px;
+            letter-spacing: -0.02em;
         }
-
-        .hero p {
-            font-size: 1.5rem;
-            margin-bottom: 2rem;
-            max-width: 850px;
-            text-shadow: 0 2px 10px rgba(0,0,0,0.4);
+        .hero h1 em { font-style: italic; color: #f3cf8f; }
+        .hero h1 .line { display: block; }
+        .hero-sub {
+            margin-top: 26px;
+            max-width: 560px;
+            font-size: 1.15rem;
+            line-height: 1.65;
+            color: rgba(255,255,255,.88);
         }
-
-        .cta-button {
-            background: #f5a623;
-            color: #333;
-            padding: 15px 40px;
-            text-decoration: none;
-            font-weight: bold;
-            font-size: 1.1rem;
-            border-radius: 5px;
-            display: inline-block;
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-transform: uppercase;
-            letter-spacing: 1px;
+        .hero-actions { margin-top: 36px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+        .hero-facts {
+            position: relative;
+            border-top: 1px solid rgba(255,255,255,.18);
+            background: rgba(10,30,43,.45);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
         }
-
-        .cta-button:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
-        }
-
-        /* Content Sections */
-        .section {
-            padding: 80px 2rem;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .section h2 {
-            font-size: 2.5rem;
-            margin-bottom: 2rem;
-            text-align: center;
-            color: #2c3e50;
-        }
-
-        .section p {
-            font-size: 1.1rem;
-            line-height: 1.8;
-            margin-bottom: 1.5rem;
-            text-align: center;
-            max-width: 800px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-
-        .band {
-            width: 100%;
-        }
-
-        .band-light {
-            background: #f8f9fa;
-        }
-
-        /* Konzept */
-        .concept-grid {
+        .hero-facts ul {
+            list-style: none;
             display: grid;
-            grid-template-columns: 1.1fr 1fr;
+            grid-template-columns: repeat(4, 1fr);
+        }
+        .hero-facts li {
+            padding: 22px 24px;
+            font-size: .95rem;
+            color: rgba(255,255,255,.82);
+            border-left: 1px solid rgba(255,255,255,.14);
+        }
+        .hero-facts li:first-child { border-left: 0; padding-left: 0; }
+        .hero-facts strong { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.3rem; color: var(--white); line-height: 1.3; }
+        .photo-note {
+            position: absolute;
+            right: 18px; bottom: 100px;
+            font-size: .72rem;
+            letter-spacing: .06em;
+            color: rgba(255,255,255,.6);
+        }
+
+        /* Intro / Leinen los */
+        .intro-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 80px; align-items: center; }
+        .pains { list-style: none; margin: 30px 0 34px; border-left: 2px solid var(--teal); }
+        .pains li {
+            font-family: var(--serif);
+            font-size: 1.35rem;
+            line-height: 1.45;
+            color: var(--navy);
+            padding: 6px 0 6px 24px;
+        }
+        .text-link {
+            color: var(--teal);
+            font-weight: 600;
+            text-decoration: underline;
+            text-decoration-thickness: 1.5px;
+            text-underline-offset: 4px;
+        }
+        .text-link:hover { color: var(--navy); }
+
+        figure.photo { position: relative; }
+        figure.photo .frame { border-radius: var(--radius); overflow: hidden; box-shadow: 0 24px 50px rgba(14,42,59,.16); }
+        figure.photo img { width: 100%; height: auto; object-fit: cover; }
+        figure.photo figcaption {
+            margin-top: 18px;
+            font-size: .95rem;
+            color: var(--muted);
+            padding-left: 18px;
+            border-left: 2px solid var(--sand-2);
+        }
+        figure.photo figcaption q {
+            display: block;
+            font-family: var(--serif);
+            font-style: italic;
+            font-size: 1.12rem;
+            line-height: 1.5;
+            color: var(--navy);
+            quotes: "„" "“";
+            margin-bottom: 6px;
+        }
+        figure.photo figcaption span { font-size: .85rem; }
+        .intro-photo .frame img { aspect-ratio: 4 / 4.4; object-position: 28% center; }
+
+        /* Zoom out band */
+        .zoom {
+            position: relative;
+            color: var(--white);
+            background: var(--navy);
+            overflow: hidden;
+        }
+        .zoom::before {
+            content: "";
+            position: absolute; inset: 0;
+            background: url("images/segeln-inseln.jpg") center 42% / cover no-repeat;
+            opacity: .38;
+        }
+        .zoom::after {
+            content: "";
+            position: absolute; inset: 0;
+            background: linear-gradient(180deg, rgba(14,42,59,.55) 0%, rgba(14,42,59,.92) 100%);
+        }
+        .zoom .wrap { position: relative; z-index: 1; }
+        .zoom h2 { color: var(--white); max-width: 760px; }
+        .zoom .kicker { color: var(--teal-light); }
+        .zoom .lead { color: rgba(255,255,255,.86); }
+        .zoom-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 60px; }
+        .zoom-item {
+            padding: 32px 30px 34px;
+            border-radius: var(--radius);
+            background: rgba(255,255,255,.07);
+            border: 1px solid rgba(255,255,255,.14);
+            backdrop-filter: blur(4px);
+            -webkit-backdrop-filter: blur(4px);
+        }
+        .zoom-item .num { font-family: var(--serif); font-size: .95rem; color: var(--teal-light); margin-bottom: 18px; display: block; }
+        .zoom-item h3 { color: var(--white); font-size: 1.35rem; }
+        .zoom-item p { color: rgba(255,255,255,.8); font-size: 1rem; }
+
+        /* Gründe */
+        .reasons-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 80px; align-items: start; }
+        figure.reasons-photo { position: sticky; top: calc(var(--header-h) + 30px); }
+        .reasons-photo .frame img { aspect-ratio: 4 / 5; object-position: 60% center; }
+        .reason { padding: 30px 0; border-top: 1px solid var(--line); }
+        .reason:last-child { border-bottom: 1px solid var(--line); }
+        .reason h3 { display: flex; gap: 16px; align-items: baseline; }
+        .reason h3 .num { font-size: .9rem; color: var(--teal); font-family: var(--sans); font-weight: 600; letter-spacing: .1em; }
+        .reason p { color: var(--navy-soft); }
+
+        .not-box {
+            margin-top: 90px;
+            padding: 46px 50px;
+            border-radius: var(--radius);
+            background: var(--sand);
+            display: grid;
+            grid-template-columns: 1fr 1.25fr;
             gap: 50px;
             align-items: center;
         }
-
-        .concept-grid .concept-text p {
-            text-align: left;
-            margin-left: 0;
+        .not-box h3 { font-size: 1.7rem; margin: 0; }
+        .not-list { list-style: none; }
+        .not-list li { padding: 8px 0 8px 34px; position: relative; color: var(--navy-soft); }
+        .not-list li::before {
+            content: "";
+            position: absolute; left: 0; top: 50%;
+            width: 18px; height: 1.5px;
+            background: var(--muted);
+        }
+        .not-list li.yes { color: var(--navy); font-weight: 600; margin-top: 8px; }
+        .not-list li.yes::before {
+            width: 14px; height: 8px; top: calc(50% - 6px);
+            background: none;
+            border-left: 2px solid var(--teal);
+            border-bottom: 2px solid var(--teal);
+            transform: rotate(-45deg);
         }
 
-        .photo {
-            border-radius: 10px;
-            overflow: hidden;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
-        }
-
-        .photo img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .concept-photo {
-            aspect-ratio: 16 / 11;
-        }
-
-        .concept-photo img {
-            object-position: 25% center;
-        }
-
-        /* Programs Section */
-        .programs-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-            margin-top: 50px;
-        }
-
-        .program-card {
-            background: white;
-            border-radius: 10px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-            transition: transform 0.3s;
+        /* Formate */
+        .formats { background: var(--sand); }
+        .formats-head { display: flex; justify-content: space-between; align-items: end; gap: 40px; margin-bottom: 54px; }
+        .formats-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 30px; align-items: stretch; }
+        .format {
+            border-radius: var(--radius);
+            background: var(--white);
+            box-shadow: 0 14px 40px rgba(14,42,59,.08);
             overflow: hidden;
             display: flex;
             flex-direction: column;
         }
-
-        .program-card:hover {
-            transform: translateY(-10px);
+        .format-img { overflow: hidden; }
+        .format-img img { width: 100%; height: auto; aspect-ratio: 2.3 / 1; object-fit: cover; }
+        .format-body { padding: 36px 38px 40px; display: flex; flex-direction: column; flex: 1; }
+        .badge {
+            align-self: flex-start;
+            font-size: .74rem;
+            font-weight: 600;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+            padding: 6px 12px;
+            border-radius: 999px;
+            background: var(--teal-wash);
+            color: var(--teal);
+            margin-bottom: 16px;
         }
-
-        .program-image {
-            aspect-ratio: 2.2 / 1;
-            overflow: hidden;
+        .format h3 { font-size: 1.75rem; }
+        .format .for { color: var(--muted); margin-bottom: 22px; }
+        .format h4 { font-size: .82rem; letter-spacing: .14em; text-transform: uppercase; color: var(--navy); margin: 8px 0 12px; }
+        .triggers { list-style: none; margin-bottom: 26px; }
+        .triggers li { padding: 7px 0 7px 30px; position: relative; color: var(--navy-soft); }
+        .triggers li::before {
+            content: "";
+            position: absolute; left: 2px; top: 15px;
+            width: 12px; height: 7px;
+            border-left: 2px solid var(--teal);
+            border-bottom: 2px solid var(--teal);
+            transform: rotate(-45deg);
         }
-
-        .program-image img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
+        .format-facts {
+            display: flex; flex-wrap: wrap; gap: 10px 22px;
+            padding: 18px 0; margin: auto 0 26px;
+            border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+            font-size: .92rem; color: var(--navy);
         }
+        .format-facts span { display: inline-flex; align-items: center; gap: 8px; }
+        .format-facts span::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+        .format.team { background: var(--navy); color: var(--white); }
+        .format.team h3, .format.team h4 { color: var(--white); }
+        .format.team .for, .format.team .triggers li { color: rgba(255,255,255,.78); }
+        .format.team .badge { background: rgba(108,192,198,.16); color: var(--teal-light); }
+        .format.team .triggers li::before { border-color: var(--teal-light); }
+        .format.team .format-facts { border-color: rgba(255,255,255,.16); color: rgba(255,255,255,.9); }
+        .team-tags { margin: 0 0 26px; padding-top: 4px; }
+        .format.team .team-tags span { background: rgba(255,255,255,.1); color: rgba(255,255,255,.9); }
+        .format.team .motto { font-family: var(--serif); font-style: italic; font-size: 1.25rem; color: #f3cf8f; margin-bottom: 18px; line-height: 1.45; }
 
-        .program-body {
-            padding: 30px 30px 40px;
+        /* Erlebnis-Band */
+        .moments { padding: 0; }
+        .moments-grid { display: grid; grid-template-columns: 1fr 1fr; min-height: 520px; }
+        .moments-grid figure { position: relative; margin: 0; }
+        .moments-grid img { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; }
+        .moments-grid figcaption {
+            position: absolute; left: 22px; bottom: 18px;
+            font-size: .8rem; color: rgba(255,255,255,.85);
+            text-shadow: 0 1px 6px rgba(0,0,0,.5);
         }
-
-        .program-card h3 {
-            font-size: 1.5rem;
-            margin-bottom: 1rem;
-            color: #4a90a4;
+        .moments-quote {
+            position: relative;
+            margin: -90px auto 0;
+            max-width: 820px;
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 46px 56px 40px;
+            text-align: center;
+            box-shadow: 0 24px 60px rgba(14,42,59,.14);
+            z-index: 2;
         }
-
-        .program-card ul {
-            list-style: none;
-            margin-top: 1rem;
+        .moments-quote blockquote {
+            font-family: var(--serif);
+            font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+            line-height: 1.45;
+            color: var(--navy);
+            font-style: italic;
         }
+        .moments-quote cite { display: block; margin-top: 18px; font-style: normal; font-size: .95rem; color: var(--muted); }
+        .moments-quote cite strong { color: var(--navy); }
 
-        .program-card li {
-            padding: 8px 0;
-            padding-left: 25px;
+        /* Ablauf */
+        .steps { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; margin-top: 60px; position: relative; }
+        .steps::before {
+            content: "";
+            position: absolute; top: 27px; left: 28px; right: 28px;
+            height: 1px; background: var(--line);
+        }
+        .step { position: relative; padding-right: 26px; }
+        .step .dot {
+            width: 56px; height: 56px; border-radius: 50%;
+            display: grid; place-items: center;
+            background: var(--white);
+            border: 1.5px solid var(--teal);
+            color: var(--teal);
+            font-family: var(--serif);
+            font-size: 1.15rem;
+            margin-bottom: 24px;
             position: relative;
         }
-
-        .program-card li:before {
-            content: "✓";
-            position: absolute;
-            left: 0;
-            color: #f5a623;
-            font-weight: bold;
+        .step.highlight .dot { background: var(--navy); border-color: var(--navy); color: var(--white); }
+        .step .phase { font-size: .74rem; letter-spacing: .14em; text-transform: uppercase; color: var(--teal); font-weight: 600; }
+        .step h3 { font-size: 1.25rem; margin: 6px 0 10px; }
+        .step p { font-size: .97rem; color: var(--navy-soft); }
+        .cta-inline {
+            margin-top: 70px;
+            padding: 34px 40px;
+            border-radius: var(--radius);
+            border: 1px solid var(--line);
+            display: flex; align-items: center; justify-content: space-between; gap: 30px;
         }
+        .cta-inline p { font-family: var(--serif); font-size: 1.35rem; color: var(--navy); line-height: 1.4; }
 
-        /* USPs Section */
-        .usps-band {
-            background:
-                linear-gradient(180deg, rgba(15,35,50,0.55) 0%, rgba(15,35,50,0.45) 100%),
-                url('images/segeln-inseln.jpg') center 45% / cover no-repeat;
+        /* Raum an Bord */
+        .space { background: var(--teal-wash); }
+        .space-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+        .space-photos { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto auto; gap: 16px; }
+        .space-photos figure { margin: 0; }
+        .space-photos .frame { border-radius: 12px; overflow: hidden; box-shadow: 0 16px 36px rgba(14,42,59,.14); }
+        .space-photos img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+        .space-photos .big { grid-column: 1 / -1; }
+        .space-photos figcaption { font-size: .82rem; color: var(--muted); margin-top: 8px; }
+        .space-points { list-style: none; margin-top: 28px; }
+        .space-points li { padding: 14px 0; border-top: 1px solid rgba(14,42,59,.1); }
+        .space-points li strong { display: block; color: var(--navy); font-weight: 600; margin-bottom: 2px; }
+        .space-points li span { color: var(--navy-soft); }
+
+        /* Coaches */
+        .coaches-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 56px; }
+        .coach {
+            border-radius: var(--radius);
+            border: 1px solid var(--line);
+            padding: 36px 32px 34px;
+            background: var(--white);
+            display: flex; flex-direction: column;
         }
-
-        .usps-band .section h2 {
-            color: white;
-            text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        .coach .avatar {
+            width: 84px; height: 84px; border-radius: 50%;
+            background: linear-gradient(140deg, var(--navy) 0%, var(--teal) 100%);
+            color: var(--white);
+            display: grid; place-items: center;
+            font-family: var(--serif); font-size: 1.6rem; letter-spacing: .04em;
+            margin-bottom: 24px;
         }
-
-        .usps-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 30px;
+        .coach .role { font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--teal); font-weight: 600; margin-bottom: 6px; }
+        .coach h3 { font-size: 1.55rem; margin-bottom: 14px; }
+        .coach p { color: var(--navy-soft); font-size: 1rem; }
+        .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 22px; }
+        .tags span { font-size: .8rem; padding: 5px 12px; border-radius: 999px; background: var(--sand); color: var(--navy); }
+        .coach.pool { background: var(--sand); border-color: transparent; }
+        .coach.pool .avatar { background: var(--white); color: var(--navy); border: 1.5px dashed var(--teal); font-size: 1.1rem; }
+        .coach.pool .tags span { background: var(--white); }
+        .coach-quote {
             margin-top: 50px;
+            display: grid; grid-template-columns: auto 1fr; gap: 26px; align-items: start;
+            max-width: 900px;
         }
-
-        .usp-card {
-            background: rgba(255,255,255,0.92);
-            padding: 30px;
-            border-radius: 10px;
-            text-align: center;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
-        }
-
-        .usp-card h3 {
-            font-size: 1.3rem;
-            margin-bottom: 1rem;
-            color: #2c3e50;
-        }
-
-        .usp-card p {
-            margin-bottom: 0;
-        }
+        .coach-quote .mark { font-family: var(--serif); font-size: 5rem; line-height: .8; color: var(--gold); }
+        .coach-quote blockquote { font-family: var(--serif); font-style: italic; font-size: 1.3rem; line-height: 1.5; color: var(--navy); }
+        .coach-quote cite { display: block; margin-top: 12px; font-style: normal; font-size: .95rem; color: var(--muted); }
 
         /* Referenzen */
-        .testimonials-intro {
-            color: #5b6b78;
+        .refs { background: var(--sand); }
+        .refs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 56px; align-items: stretch; }
+        .ref {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 36px 32px 30px;
+            box-shadow: 0 10px 30px rgba(14,42,59,.06);
+            display: flex; flex-direction: column;
         }
-
-        .stars {
-            color: #f5a623;
-            font-size: 1.15rem;
-            letter-spacing: 3px;
-            line-height: 1;
+        .ref .stars { color: var(--gold); letter-spacing: 3px; font-size: 1rem; margin-bottom: 18px; }
+        .ref h3 { font-size: 1.3rem; margin-bottom: 14px; line-height: 1.3; }
+        .ref p { font-size: 1rem; color: var(--navy-soft); }
+        .ref footer { margin-top: auto; padding-top: 24px; display: flex; align-items: center; gap: 14px; }
+        .ref .ini {
+            width: 44px; height: 44px; border-radius: 50%;
+            background: var(--teal-wash); color: var(--teal);
+            display: grid; place-items: center; font-weight: 700;
         }
+        .ref .who strong { display: block; color: var(--navy); line-height: 1.3; }
+        .ref .who span { font-size: .88rem; color: var(--muted); }
 
-        .review-featured {
-            display: grid;
-            grid-template-columns: 260px 1fr;
-            gap: 40px;
-            background: linear-gradient(135deg, #2c3e50 0%, #34586b 100%);
-            color: white;
-            border-radius: 14px;
-            padding: 50px 50px 45px;
-            margin-top: 50px;
-            box-shadow: 0 15px 35px rgba(44,62,80,0.25);
-            position: relative;
-            overflow: hidden;
-        }
+        /* Termine & Investition */
+        .dates-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 56px; }
+        .date-card { border-radius: var(--radius); padding: 38px 40px; border: 1px solid var(--line); background: var(--white); display: flex; flex-direction: column; }
+        .date-card.open { background: var(--navy); color: var(--white); border-color: var(--navy); }
+        .date-card.open h3 { color: var(--white); }
+        .date-card .when { font-family: var(--serif); font-size: 2rem; line-height: 1.2; margin: 6px 0 16px; color: var(--navy); }
+        .date-card.open .when { color: #f3cf8f; }
+        .date-card p { color: var(--navy-soft); }
+        .date-card.open p { color: rgba(255,255,255,.8); }
+        .date-card .btn { align-self: flex-start; margin-top: 28px; }
+        .date-card .badge { margin-bottom: 10px; }
+        .date-card.open .badge { background: rgba(108,192,198,.16); color: var(--teal-light); }
 
-        .review-featured::after {
-            content: "\201D";
-            position: absolute;
-            right: 30px;
-            bottom: -70px;
-            font-family: Georgia, 'Times New Roman', serif;
-            font-size: 18rem;
-            line-height: 1;
-            color: rgba(255,255,255,0.06);
-            pointer-events: none;
-        }
+        .invest { margin-top: 28px; display: grid; grid-template-columns: 1fr 1.2fr; gap: 50px; padding: 44px 40px; border-radius: var(--radius); background: var(--sand); }
+        .invest h3 { font-size: 1.6rem; }
+        .invest ul { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 26px; }
+        .invest li { padding-left: 22px; position: relative; color: var(--navy); }
+        .invest li::before { content: ""; position: absolute; left: 0; top: 11px; width: 8px; height: 8px; border-radius: 50%; background: var(--teal); }
+        .invest .note { margin-top: 20px; color: var(--navy-soft); }
 
-        .review-featured .review-meta {
-            border-right: 1px solid rgba(255,255,255,0.18);
-            padding-right: 30px;
-        }
+        .facts { margin-top: 70px; }
+        .facts h3 { font-size: 1.6rem; margin-bottom: 26px; }
+        .facts dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--line); }
+        .facts dl > div { padding: 24px 26px 24px 0; border-bottom: 1px solid var(--line); }
+        .facts dt { font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--teal); font-weight: 600; margin-bottom: 6px; }
+        .facts dd { color: var(--navy); }
 
-        .review-featured .stars {
-            font-size: 1.4rem;
-            margin-bottom: 1.2rem;
-        }
-
-        .review-featured .review-highlight {
-            font-family: Georgia, 'Times New Roman', serif;
-            font-size: 1.35rem;
-            line-height: 1.5;
-            font-style: italic;
-            margin-bottom: 1.5rem;
-        }
-
-        .review-featured .review-text p {
-            text-align: left;
-            margin: 0 0 1rem;
-            max-width: none;
-            font-size: 1.05rem;
-            color: rgba(255,255,255,0.92);
-        }
-
-        .review-featured .review-author {
-            color: white;
-        }
-
-        .review-featured .review-date {
-            color: rgba(255,255,255,0.7);
-        }
-
-        .reviews-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 30px;
-            margin-top: 30px;
-            align-items: stretch;
-        }
-
-        .review-card {
-            background: white;
-            border-radius: 12px;
-            padding: 32px 30px 28px;
-            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
-            border-top: 4px solid #4a90a4;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .review-card .stars {
-            margin-bottom: 1.1rem;
-        }
-
-        .review-card .review-text {
-            position: relative;
-        }
-
-        .review-card .review-text p {
-            text-align: left;
-            margin: 0 0 1rem;
-            max-width: none;
-            font-size: 1rem;
-            line-height: 1.75;
-        }
-
-        .review-card .review-text.is-clamped {
-            max-height: 17.5em;
-            overflow: hidden;
-        }
-
-        .review-card .review-text.is-clamped::after {
-            content: "";
-            position: absolute;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            height: 4em;
-            background: linear-gradient(180deg, rgba(255,255,255,0) 0%, #fff 90%);
-        }
-
-        .review-toggle {
-            align-self: flex-start;
-            background: none;
-            border: none;
-            color: #4a90a4;
-            font: inherit;
-            font-weight: 600;
-            font-size: 0.95rem;
+        /* FAQ */
+        .faq { background: var(--white); }
+        .faq-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 80px; align-items: start; }
+        .faq-side { position: sticky; top: calc(var(--header-h) + 30px); }
+        .faq-side h2 { font-size: clamp(1.9rem, 3vw, 2.4rem); }
+        .faq-side p { color: var(--navy-soft); margin-bottom: 28px; }
+        .faq-list details { border-top: 1px solid var(--line); }
+        .faq-list details:last-child { border-bottom: 1px solid var(--line); }
+        .faq-list summary {
+            list-style: none;
             cursor: pointer;
-            padding: 0;
-            margin: 0.2rem 0 1.2rem;
+            padding: 24px 50px 24px 0;
+            font-family: var(--serif);
+            font-size: 1.25rem;
+            color: var(--navy);
+            position: relative;
+            line-height: 1.4;
         }
-
-        .review-toggle:hover {
-            text-decoration: underline;
+        .faq-list summary::-webkit-details-marker { display: none; }
+        .faq-list summary::after {
+            content: "";
+            position: absolute; right: 8px; top: 50%;
+            width: 12px; height: 12px;
+            border-right: 2px solid var(--teal); border-bottom: 2px solid var(--teal);
+            transform: translateY(-70%) rotate(45deg);
+            transition: transform .25s;
         }
+        .faq-list details[open] summary::after { transform: translateY(-30%) rotate(-135deg); }
+        .faq-list .answer { padding: 0 40px 26px 0; color: var(--navy-soft); }
 
-        .review-card .review-footer {
-            margin-top: auto;
-        }
-
-        .review-footer {
-            display: flex;
-            align-items: center;
-            gap: 14px;
-            margin-top: 1.2rem;
-            padding-top: 1.2rem;
-            border-top: 1px solid #e8edf0;
-        }
-
-        .review-featured .review-footer {
-            border-top: none;
-            padding-top: 0;
-            margin-top: 0;
-        }
-
-        .avatar {
-            width: 46px;
-            height: 46px;
-            border-radius: 50%;
-            background: linear-gradient(135deg, #4a90a4 0%, #6bb5c7 100%);
-            color: white;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-weight: 700;
-            font-size: 1.1rem;
-            flex-shrink: 0;
-        }
-
-        .review-featured .avatar {
-            background: #f5a623;
-            color: #2c3e50;
-        }
-
-        .review-author {
-            font-weight: 700;
-            color: #2c3e50;
-            display: block;
-        }
-
-        .review-date {
-            font-size: 0.9rem;
-            color: #7a8a96;
-            display: block;
-        }
-
-        .review-label {
-            display: inline-block;
-            margin-top: 1.4rem;
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            letter-spacing: 1.5px;
-            color: #f5a623;
-            font-weight: 700;
-        }
-
-        /* Details Section */
-        .onboard-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-            margin: 10px 0 60px;
-        }
-
-        .onboard-grid figure {
-            margin: 0;
-        }
-
-        .onboard-grid .photo {
-            aspect-ratio: 16 / 10;
-        }
-
-        .onboard-grid figcaption {
+        /* Schluss-CTA */
+        .final {
+            position: relative;
+            background: var(--navy);
+            color: var(--white);
             text-align: center;
-            margin-top: 10px;
-            color: #4a90a4;
-            font-weight: 600;
+            overflow: hidden;
         }
-
-        .details-content {
-            max-width: 800px;
-            margin: 0 auto;
+        .final::before {
+            content: "";
+            position: absolute; inset: 0;
+            background: url("images/yacht-marina.jpg") center 60% / cover no-repeat;
+            opacity: .22;
         }
-
-        .detail-item {
-            margin-bottom: 2rem;
-        }
-
-        .detail-item h3 {
-            color: #4a90a4;
-            margin-bottom: 0.5rem;
-            font-size: 1.3rem;
-        }
-
-        /* CTA Section */
-        .cta-section {
-            background: linear-gradient(135deg, #4a90a4 0%, #5ba3b5 100%);
-            color: white;
-            padding: 80px 2rem;
-            text-align: center;
-        }
-
-        .cta-section h2 {
-            font-size: 2.5rem;
-            color: white;
-            margin-bottom: 1.5rem;
+        .final .wrap { position: relative; }
+        .final .kicker { color: var(--teal-light); }
+        .final h2 { color: var(--white); max-width: 820px; margin: 0 auto 22px; }
+        .final p { color: rgba(255,255,255,.85); max-width: 640px; margin: 0 auto; font-size: 1.12rem; }
+        .final .btn { margin-top: 38px; }
+        .final .alt { margin-top: 18px; font-size: .95rem; color: rgba(255,255,255,.7); }
+        .final .alt a { color: var(--white); }
+        .final .claim {
+            margin-top: 70px;
+            font-family: var(--serif);
+            font-style: italic;
+            font-size: clamp(1.4rem, 2.6vw, 2rem);
+            color: #f3cf8f;
         }
 
         /* Footer */
-        footer {
-            background: #2c3e50;
-            color: white;
-            padding: 30px 2rem;
-            text-align: center;
+        .site-footer { background: #0a2130; color: rgba(255,255,255,.7); padding: 56px 0 40px; font-size: .92rem; }
+        .footer-top { display: flex; justify-content: space-between; align-items: center; gap: 30px; flex-wrap: wrap; padding-bottom: 32px; border-bottom: 1px solid rgba(255,255,255,.1); }
+        .footer-top img { height: 48px; width: auto; }
+        .footer-links { display: flex; flex-wrap: wrap; gap: 10px 28px; }
+        .footer-links a { color: rgba(255,255,255,.85); text-decoration: none; }
+        .footer-links a:hover { color: var(--white); text-decoration: underline; }
+        .footer-bottom { padding-top: 26px; display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; font-size: .85rem; }
+
+        /* Mobile CTA */
+        .mobile-cta { display: none; }
+
+        /* Reveal */
+        .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s ease, transform .8s ease; }
+        .reveal.in { opacity: 1; transform: none; }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            .reveal { opacity: 1; transform: none; transition: none; }
+            .btn, .btn .arrow { transition: none; }
         }
 
         /* Responsive */
-        @media (max-width: 1000px) {
-            .reviews-grid {
-                grid-template-columns: 1fr;
-            }
+        @media (max-width: 1080px) {
+            .main-nav { gap: 22px; }
+            .brand-tag { display: none; }
+            .steps { grid-template-columns: 1fr; gap: 26px; }
+            .steps::before { top: 28px; bottom: 28px; left: 27px; right: auto; width: 1px; height: auto; }
+            .step { display: grid; grid-template-columns: 56px 1fr; gap: 0 24px; padding-right: 0; }
+            .step .dot { margin-bottom: 0; grid-row: 1 / span 3; }
+            .coaches-grid, .refs-grid { grid-template-columns: 1fr 1fr; }
+            .coach.pool { grid-column: 1 / -1; }
         }
 
         @media (max-width: 900px) {
-            .concept-grid {
-                grid-template-columns: 1fr;
-                gap: 30px;
+            :root { --header-h: 66px; }
+            .section { padding: 80px 0; }
+            .brand img { height: 38px; }
+            .nav-toggle { display: block; }
+            .main-nav {
+                position: fixed;
+                top: var(--header-h); left: 0; right: 0;
+                flex-direction: column; align-items: stretch; gap: 0;
+                background: var(--white);
+                padding: 10px 28px 28px;
+                border-bottom: 1px solid var(--line);
+                box-shadow: 0 20px 40px rgba(14,42,59,.12);
+                transform: translateY(-8px);
+                opacity: 0; visibility: hidden;
+                transition: opacity .2s, transform .2s, visibility .2s;
             }
+            .nav-open .main-nav { opacity: 1; visibility: visible; transform: none; }
+            .main-nav a:not(.btn) { padding: 15px 0; border-bottom: 1px solid var(--line); font-size: 1.05rem; }
+            .main-nav a:not(.btn)::after { display: none; }
+            .main-nav .btn { margin-top: 20px; justify-content: center; padding: 15px 22px; }
 
-            .review-featured {
-                grid-template-columns: 1fr;
-                gap: 25px;
-                padding: 35px 25px 30px;
+            .hero { padding-top: calc(var(--header-h) + 40px); }
+            .hero-bg { background-position: 66% 60%; }
+            .hero-bg::after {
+                background: linear-gradient(180deg, rgba(10,30,43,.78) 0%, rgba(10,30,43,.55) 45%, rgba(10,30,43,.85) 100%);
             }
+            .hero-facts ul { grid-template-columns: 1fr 1fr; }
+            .hero-facts li { padding: 16px 18px; border-left: 0; border-top: 1px solid rgba(255,255,255,.1); }
+            .hero-facts li:nth-child(odd) { padding-left: 0; }
+            .photo-note { display: none; }
 
-            .review-featured .review-meta {
-                border-right: none;
-                padding-right: 0;
-                border-bottom: 1px solid rgba(255,255,255,0.18);
-                padding-bottom: 20px;
+            .intro-grid, .reasons-grid, .space-grid, .faq-grid, .formats-grid, .dates-grid, .invest { grid-template-columns: 1fr; gap: 44px; }
+            figure.reasons-photo, .faq-side { position: static; }
+            .reasons-photo .frame img { aspect-ratio: 16 / 10; }
+            .intro-photo .frame img { aspect-ratio: 4 / 3.4; }
+            .zoom-grid { grid-template-columns: 1fr; gap: 18px; margin-top: 40px; }
+            .not-box { grid-template-columns: 1fr; gap: 24px; padding: 34px 28px; margin-top: 60px; }
+            .formats-head { flex-direction: column; align-items: flex-start; gap: 10px; }
+            .format-body { padding: 30px 26px 32px; }
+            .moments-grid { grid-template-columns: 1fr; min-height: 0; }
+            .moments-grid figure { aspect-ratio: 16 / 10; }
+            .moments-grid figcaption { top: 14px; bottom: auto; left: 16px; }
+            .moments-quote { margin: -50px 20px 0; padding: 32px 26px 28px; }
+            .cta-inline { flex-direction: column; align-items: flex-start; padding: 28px 26px; }
+            .coaches-grid, .refs-grid { grid-template-columns: 1fr; }
+            .coach-quote { grid-template-columns: 1fr; gap: 6px; }
+            .coach-quote .mark { font-size: 3.6rem; }
+            .invest { padding: 32px 26px; }
+            .invest ul { grid-template-columns: 1fr; }
+            .facts dl { grid-template-columns: 1fr 1fr; }
+            .date-card { padding: 32px 28px; }
+
+            .mobile-cta {
+                display: block;
+                position: fixed; left: 14px; right: 14px; bottom: 14px;
+                z-index: 90;
+                transform: translateY(120%);
+                transition: transform .3s;
             }
+            .mobile-cta.show { transform: none; }
+            .mobile-cta .btn { width: 100%; justify-content: center; box-shadow: 0 12px 30px rgba(14,42,59,.3); }
+            .site-footer { padding-bottom: 100px; }
         }
 
-        @media (max-width: 768px) {
-            .hero {
-                min-height: 75vh;
-                padding-top: 10vh;
-            }
-
-            .hero h1 {
-                font-size: 2rem;
-            }
-
-            .hero p {
-                font-size: 1.2rem;
-            }
-
-            nav {
-                display: none;
-            }
-
-            .section {
-                padding: 60px 1rem;
-            }
-
-            .section h2,
-            .cta-section h2 {
-                font-size: 2rem;
-            }
-
-            .onboard-grid {
-                grid-template-columns: 1fr;
-            }
+        @media (max-width: 520px) {
+            .wrap { padding: 0 20px; }
+            body { font-size: 1rem; }
+            .hero h1 { font-size: 2.45rem; }
+            .hero-sub { font-size: 1.05rem; }
+            .hero-actions .btn { width: 100%; justify-content: center; white-space: normal; text-align: center; }
+            .pains li { font-size: 1.18rem; }
+            .facts dl { grid-template-columns: 1fr; }
+            .main-nav { padding: 6px 20px 22px; }
         }
     </style>
 </head>
 <body>
 
-    <header>
-        <div class="header-content">
-            <div class="brand">
-                <img src="logo.png" alt="Sailing X Logo">
-                <span>Ein Segelerlebnis das belebt</span>
-            </div>
-            <nav>
-                <a href="#konzept">Konzept</a>
-                <a href="#programme">Programme</a>
-                <a href="#referenzen">Referenzen</a>
-                <a href="#details">Details</a>
-                <a href="academy/">Academy</a>
-                <a href="#kontakt">Kontakt</a>
+    <header class="site-header" id="header">
+        <div class="wrap">
+            <a href="#top" class="brand" aria-label="SailingX – zum Seitenanfang">
+                <img src="logo.png" alt="SailingX" width="396" height="200">
+                <span class="brand-tag">Coaching<br>auf See</span>
+            </a>
+            <button class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav"><span></span></button>
+            <nav class="main-nav" id="nav" aria-label="Hauptnavigation">
+                <a href="#toern">Der Törn</a>
+                <a href="#ablauf">Ablauf</a>
+                <a href="#coaches">Coaches</a>
+                <a href="#termine">Termine</a>
+                <a href="#faq">FAQ</a>
+                <a href="#kontakt" class="btn btn-navy">Erstgespräch anfragen</a>
             </nav>
         </div>
     </header>
 
-    <section class="hero">
-        <h1>Nimm das Steuer selbst in die Hand</h1>
-        <p>Wir geben dir und deinem Team Raum und die Chance euch weiter zu entwickeln, wie ihr es euch bisher nicht vorstellen konntet</p>
-        <a href="mailto:office@sailingx.at" class="cta-button">Lerne uns persönlich kennen</a>
-    </section>
+    <main id="top">
 
-    <section class="section" id="konzept">
-        <h2>Das Sailing X Konzept</h2>
-        <div class="concept-grid">
-            <div class="concept-text">
-                <p>
-                    Was ist die Idee von SailingX. Viele von euch haben schon diverse Seminare und Weiterbildungen besucht. Doch wie viel konntet ihr für Euch final nutzen.
-                    Persönlich denken wir, dass die Seminare alle für sich wahrscheinlich gut waren, aber es fehlte meist der Raum & die Zeit dies zu verinnerlichen.
-                    Aus diesem Grund gehen wir genau in die entgegengesetzte Richtung. Bei uns bekommst du Raum & Zeit und Coaching bzw. Training nach Bedarf zu deinem Thema.
-                </p>
-                <p>
-                    Die zentrale Philosophie von Sailing X basiert auf der Analogie zwischen dem manövrieren einer Segelyacht und der Steuerung des eigenen Wirkens. Losgelöst vom Alltag ermöglichen wir nachhaltige Veränderungen und tiefe Einsichten in der Atmosphäre auf See.
-                </p>
-                <p>
-                    Das Segeln wird zur realen Metapher für das Halten des Kurses trotz Gegenwind, für flexibles Handeln und die Notwendigkeit effektiver Teamarbeit.
-                </p>
+        <!-- HERO -->
+        <section class="hero" aria-label="Einleitung">
+            <div class="hero-bg" role="img" aria-label="Segelyacht unter Segeln im Sonnenuntergang vor der kroatischen Küste"></div>
+            <div class="wrap">
+                <span class="kicker">Coaching auf See</span>
+                <h1>
+                    <span class="line">Montagfrüh.</span>
+                    <span class="line">Dein Schreibtisch ist derselbe.</span>
+                    <span class="line"><em>Dein Blick darauf nicht.</em></span>
+                </h1>
+                <p class="hero-sub">Der Grund liegt einige Seemeilen hinter dir: ein Coaching-Törn für Unternehmerinnen, Unternehmer und Führungskräfte – vier bis sieben Tage auf einer Segelyacht in Kroatien.</p>
+                <div class="hero-actions">
+                    <a href="#kontakt" class="btn btn-gold">Erstgespräch anfragen <span class="arrow" aria-hidden="true">→</span></a>
+                    <a href="#termine" class="btn btn-ghost">Nächster offener Törn: Ende September 2027</a>
+                </div>
             </div>
-            <div class="photo concept-photo">
-                <img src="images/fruehstueck-gespraech.jpg" alt="Gesprächsrunde beim Frühstück im Cockpit der Yacht" loading="lazy" width="1400" height="788">
+            <span class="photo-note">Echtes Foto von unserem Törn – nicht KI-generiert</span>
+            <div class="hero-facts">
+                <div class="wrap">
+                    <ul>
+                        <li><strong>4 bis 7 Tage</strong>auf dem Meer</li>
+                        <li><strong>4 bis 6 Teilnehmende</strong>persönlicher Rahmen</li>
+                        <li><strong>Marina Kaštela</strong>Kroatien, nahe Split</li>
+                        <li><strong>Keine Segelkenntnisse</strong>nötig</li>
+                    </ul>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <div class="band band-light">
-        <section class="section" id="programme">
-            <h2>Unsere Programme</h2>
-            <div class="programs-grid">
-                <div class="program-card">
-                    <div class="program-image">
-                        <img src="images/fruehstueck-bucht.jpg" alt="Gemeinsames Frühstück an Bord in einer ruhigen Bucht" loading="lazy" width="1121" height="489">
+        <!-- LEINEN LOS -->
+        <section class="section" id="toern">
+            <div class="wrap intro-grid">
+                <div class="reveal">
+                    <span class="kicker">Dein Coaching-Törn mit SailingX</span>
+                    <h2>Leinen los vom Tagesgeschäft</h2>
+                    <ul class="pains">
+                        <li>Seit Monaten liegt eine Entscheidung auf deinem Schreibtisch.</li>
+                        <li>Dein Kalender ist voll. Die wichtigste Frage steht nicht drin.</li>
+                        <li>Deine Energie reicht für das Tagesgeschäft. Für mehr nicht.</li>
+                    </ul>
+                    <p>SailingX holt dich aus diesem Takt: auf eine Segelyacht in Kroatien, mit Coaching, das sich nach deinen Themen richtet. Hier arbeitest du an dem, was gerade wirklich ansteht – mit Abstand zum Alltag und Zeit für Reflexion. <a href="#coaches" class="text-link">Die Menschen, die das Boot steuern, sind deine Coaches.</a></p>
+                    <p>Segelkenntnisse benötigst du keine, nur die Bereitschaft mitzuarbeiten und dich einzulassen. Zwischen den Manövern hast du Zeit. Zum Reden. Zum Schweigen. Zum Nachdenken über die offene Entscheidung und darüber, wofür du deine Energie eigentlich brauchst.</p>
+                </div>
+                <figure class="photo intro-photo reveal">
+                    <div class="frame">
+                        <img src="images/fruehstueck-gespraech.jpg" alt="Teilnehmende im Gespräch beim Frühstück im Cockpit der Yacht" width="1400" height="788" loading="lazy">
                     </div>
-                    <div class="program-body">
-                        <h3>Executive Leadership Törn</h3>
-                        <p><strong>Für Unternehmer & C-Level-Führungskräfte</strong></p>
-                        <ul>
-                            <li>Austausch mit Gleichgesinnten</li>
-                            <li>Ausbrechen aus dem Alltag</li>
-                            <li>Persönliche Betreuung individueller Themen</li>
-                            <li>Strategische Klarheit gewinnen</li>
-                            <li>Raum & Zeit um wieder zu denken und zu fühlen</li>
+                    <figcaption>
+                        <q>Ich habe für mich gemerkt, dass man sich durch die Ruhe auf dem Wasser und die Distanz zum Alltag viel offener auf das Coaching einlassen kann.</q>
+                        <span>Emma, Teilnehmerin · Frühstück im Cockpit</span>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- ZOOM OUT -->
+        <section class="section zoom" id="warum" aria-labelledby="zoom-title">
+            <div class="wrap">
+                <span class="kicker">Warum auf See</span>
+                <h2 id="zoom-title">Zoom out: Abstand, der etwas verändert</h2>
+                <p class="lead">Segeln ersetzt keine Führungserfahrung. Es schafft eine Situation, in der sich zeigt, wie du führst – und was deine nächste Entscheidung braucht.</p>
+                <div class="zoom-grid">
+                    <div class="zoom-item reveal">
+                        <span class="num">01</span>
+                        <h3>Der Alltag bleibt zurück</h3>
+                        <p>Keine Termine im Halbstundentakt. Keine ständige Erreichbarkeit. Du bekommst Zeit für die Themen, die sonst immer wieder verschoben werden.</p>
+                    </div>
+                    <div class="zoom-item reveal">
+                        <span class="num">02</span>
+                        <h3>Dein Thema bestimmt den Törn</h3>
+                        <p>Eine neue Rolle? Eine offene Entscheidung? Ein Konflikt, der Energie kostet? Dein Coaching richtet sich nach dem, was für dich gerade ansteht.</p>
+                    </div>
+                    <div class="zoom-item reveal">
+                        <span class="num">03</span>
+                        <h3>Tage statt Stunden</h3>
+                        <p>Ein Wochenende reicht oft gerade zum Herunterfahren. Auf See hast du die Zeit, die es braucht: erst Abstand, dann Klarheit, dann den Blick nach vorne.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GRÜNDE -->
+        <section class="section" id="gruende" aria-labelledby="gruende-title">
+            <div class="wrap">
+                <div class="reasons-grid">
+                    <figure class="photo reasons-photo reveal">
+                        <div class="frame">
+                            <img src="images/crew-segeln.jpg" alt="Crew im Cockpit der Segelyacht bei Fahrt mit Krängung" width="1400" height="933" loading="lazy">
+                        </div>
+                        <figcaption><span>Unterwegs in der Adria – heute am Steuer, morgen an der Schot.</span></figcaption>
+                    </figure>
+                    <div>
+                        <span class="kicker">Was an Bord anders ist</span>
+                        <h2 id="gruende-title">An Bord entscheidest nicht immer du</h2>
+                        <p class="lead">Die Aufgaben wechseln. Heute stehst du am Steuer, morgen folgst du dem Kommando eines anderen. Für jemanden, der sonst jede Entscheidung trägt, ist das ungewohnt. Und aufschlussreich.</p>
+                        <div style="margin-top: 36px;">
+                            <div class="reason reveal">
+                                <h3><span class="num">01</span>Führung zeigt sich im Tun</h3>
+                                <p>Ein Anlegemanöver bei Seitenwind zeigt dir, wie du unter Druck kommunizierst. Im Coaching sprichst du anschließend darüber, solange der Eindruck noch frisch ist.</p>
+                            </div>
+                            <div class="reason reveal">
+                                <h3><span class="num">02</span>Captains unter sich</h3>
+                                <p>Beim offenen Törn teilst du die Yacht mit Führungskräften aus anderen Unternehmen. Mit ihnen redest du über Zweifel, die du im eigenen Haus für dich behältst.</p>
+                            </div>
+                            <div class="reason reveal">
+                                <h3><span class="num">03</span>Logbuch mit Fortsetzung</h3>
+                                <p>Was du an Bord erlebst und was in deinem persönlichen Logbuch landet, besprechen wir einige Wochen nach der Rückkehr noch einmal: Was davon ist im Alltag angekommen?</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="not-box reveal">
+                    <div>
+                        <span class="kicker">Was SailingX nicht ist</span>
+                        <h3>Du hast schon viele Seminare und Weiterbildungen besucht?</h3>
+                    </div>
+                    <div>
+                        <p style="color: var(--navy-soft); margin-bottom: 14px;">Dann kennst du das: Die Impulse sind gut – und nach zwei Wochen Alltag sind sie verpufft. SailingX ist bewusst etwas anderes.</p>
+                        <ul class="not-list">
+                            <li>Kein Seminar mit Folien und festem Lehrplan.</li>
+                            <li>Kein Retreat, bei dem du dich eine Woche lang zurücklehnst.</li>
+                            <li>Kein Teamevent mit Programmpunkten zum Abhaken.</li>
+                            <li class="yes">Sondern Coaching zu deinem Thema – mit Zeit, Abstand und einer Crew, die mitdenkt.</li>
                         </ul>
                     </div>
                 </div>
+            </div>
+        </section>
 
-                <div class="program-card">
-                    <div class="program-image">
-                        <img src="images/crew-segeln.jpg" alt="Crew im Cockpit beim Segeln unter vollen Segeln" loading="lazy" width="1400" height="933" style="object-position: center 58%;">
+        <!-- FORMATE -->
+        <section class="section formats" id="formate" aria-labelledby="formate-title">
+            <div class="wrap">
+                <div class="formats-head">
+                    <div>
+                        <span class="kicker">So gehst du an Bord</span>
+                        <h2 id="formate-title" style="margin-bottom: 0;">Zuerst für dich. Dann gern für dein Team.</h2>
                     </div>
-                    <div class="program-body">
-                        <h3>Team Corporate Development</h3>
-                        <p><strong>Für Unternehmens-Teams</strong></p>
+                    <a href="#kontakt" class="btn btn-outline">Erstgespräch anfragen <span class="arrow" aria-hidden="true">→</span></a>
+                </div>
+                <div class="formats-grid">
+                    <article class="format reveal">
+                        <div class="format-img">
+                            <img src="images/fruehstueck-bucht.jpg" alt="Gemeinsames Frühstück an Bord in einer ruhigen Bucht" width="1121" height="489" loading="lazy">
+                        </div>
+                        <div class="format-body">
+                            <span class="badge">Offener Törn</span>
+                            <h3>Leadership-Törn</h3>
+                            <p class="for">Für Unternehmerinnen, Unternehmer und Führungskräfte, die Abstand brauchen, um klarer zu sehen.</p>
+                            <h4>Der Törn ist für dich, wenn …</h4>
+                            <ul class="triggers">
+                                <li>eine Entscheidung seit Monaten darauf wartet, getroffen zu werden.</li>
+                                <li>du in einer neuen Rolle angekommen bist – oder vor einer stehst.</li>
+                                <li>ein Konflikt mehr Energie kostet, als er sollte.</li>
+                                <li>du zwischen Organisation und Mitarbeitenden stehst und selbst kaum noch zu dir kommst.</li>
+                            </ul>
+                            <div class="format-facts">
+                                <span>Ende September 2027</span>
+                                <span>4 bis 6 Teilnehmende</span>
+                                <span>aus verschiedenen Unternehmen</span>
+                            </div>
+                            <a href="mailto:office@sailingx.at?subject=Anfrage%20offener%20Leadership-T%C3%B6rn" class="btn btn-navy">Platz im offenen Törn anfragen <span class="arrow" aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+
+                    <article class="format team reveal">
+                        <div class="format-body">
+                            <span class="badge">Individuell gestaltet</span>
+                            <h3>Dein eigener Törn</h3>
+                            <p class="motto">Dein Team ist dasselbe.<br>Euer Zusammenspiel nicht.</p>
+                            <p class="for">Du hast SailingX für dich entdeckt und willst es mit anderen erleben? Dann stellen wir einen Törn mit eigenem Termin zusammen – zum Beispiel für:</p>
+                            <ul class="triggers">
+                                <li>vier Vorstandsmitglieder, die gemeinsam Klarheit über den nächsten Kurs gewinnen wollen,</li>
+                                <li>ein Führungsteam, das nach einer Veränderung wieder zu einem „Wir“ finden soll,</li>
+                                <li>Kolleginnen und Kollegen aus deinem Business-Netzwerk.</li>
+                            </ul>
+                            <h4>Typische Themen für Teams</h4>
+                            <div class="tags team-tags"><span>Rollen klären</span><span>Konflikte lösen</span><span>Ein „Wir“ schaffen</span><span>Gemeinsam Kurs setzen</span></div>
+                            <div class="format-facts">
+                                <span>Termin nach Absprache</span>
+                                <span>3 bis 9 Monate Vorlauf</span>
+                            </div>
+                            <a href="mailto:office@sailingx.at?subject=Anfrage%20eigener%20T%C3%B6rn" class="btn btn-gold">Eigenen Törn anfragen <span class="arrow" aria-hidden="true">→</span></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- MOMENTE -->
+        <section class="moments" aria-label="Eindrücke von Bord">
+            <div class="moments-grid">
+                <figure>
+                    <img src="images/segeln-inseln.jpg" alt="Die Yacht unter vollen Segeln vor der kroatischen Inselwelt" width="2000" height="1333" loading="lazy">
+                    <figcaption>Unter Segeln vor der kroatischen Küste</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/yacht-marina.jpg" alt="Unsere Segelyacht am Steg in der Marina" width="1200" height="675" loading="lazy">
+                    <figcaption>Ausgangspunkt: die Marina</figcaption>
+                </figure>
+            </div>
+            <div class="wrap">
+                <div class="moments-quote reveal">
+                    <blockquote>„Das Segeln war auch ohne Vorkenntnisse überhaupt kein Problem – ich wurde super abgeholt und fühlte mich absolut sicher. Die Ruhe auf dem Boot bietet Raum zur Sortierung der eigenen Gedanken.“</blockquote>
+                    <cite><strong>Andrea</strong> · Angestellte, Teilnehmerin</cite>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABLAUF -->
+        <section class="section" id="ablauf" aria-labelledby="ablauf-title">
+            <div class="wrap">
+                <span class="kicker">Vor, während und nach dem Törn</span>
+                <h2 id="ablauf-title">So läuft dein Törn ab</h2>
+                <p class="lead">Dein Thema steht fest, bevor du an Bord gehst. Und es endet nicht, wenn du wieder an Land bist.</p>
+                <ol class="steps">
+                    <li class="step reveal">
+                        <span class="dot">1</span>
+                        <span class="phase">Vorher</span>
+                        <h3>Erstgespräch</h3>
+                        <p>Wir klären, ob SailingX zu deinem Anliegen passt – und welches Format und welcher Termin.</p>
+                    </li>
+                    <li class="step reveal">
+                        <span class="dot">2</span>
+                        <span class="phase">Vorher</span>
+                        <h3>Einzelgespräch</h3>
+                        <p>Mit deinem Coach legst du fest, woran du arbeiten willst und woran du merkst, dass sich etwas verändert hat.</p>
+                    </li>
+                    <li class="step reveal">
+                        <span class="dot">3</span>
+                        <span class="phase">Vorher</span>
+                        <h3>Crew-Treffen</h3>
+                        <p>Du lernst die anderen Teilnehmenden und die Crew vor der Abreise kennen. Wer an Bord geht, weiß, mit wem.</p>
+                    </li>
+                    <li class="step highlight reveal">
+                        <span class="dot">4</span>
+                        <span class="phase">An Bord</span>
+                        <h3>Der Törn</h3>
+                        <p>Vier bis sieben Tage ab Marina Kaštela: segeln, mit anpacken, Coaching zu deinem Thema – und Zeit zum Nachdenken dazwischen.</p>
+                    </li>
+                    <li class="step reveal">
+                        <span class="dot">5</span>
+                        <span class="phase">Danach</span>
+                        <h3>Nachgespräch</h3>
+                        <p>Einige Wochen später schauen wir gemeinsam auf dein Logbuch: Was ist im Alltag angekommen?</p>
+                    </li>
+                </ol>
+                <div class="cta-inline reveal">
+                    <p>Lass uns klären, ob ein Törn zu deinem Thema passt.</p>
+                    <a href="#kontakt" class="btn btn-navy">Erstgespräch anfragen <span class="arrow" aria-hidden="true">→</span></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- RAUM AN BORD -->
+        <section class="section space" id="an-bord" aria-labelledby="space-title">
+            <div class="wrap space-grid">
+                <div class="space-photos reveal">
+                    <figure class="big">
+                        <div class="frame"><img src="images/salon.jpg" alt="Heller Salon mit Pantry und Sitzecke unter Deck" width="1200" height="675" loading="lazy"></div>
+                        <figcaption>Der Salon: Küche, Esstisch, Treffpunkt</figcaption>
+                    </figure>
+                    <figure class="big">
+                        <div class="frame"><img src="images/kabine.jpg" alt="Doppelkabine an Bord der Yacht" width="1200" height="675" loading="lazy"></div>
+                        <figcaption>Eine der Doppelkabinen</figcaption>
+                    </figure>
+                </div>
+                <div class="reveal">
+                    <span class="kicker">Leben an Bord</span>
+                    <h2 id="space-title">Eng ist es. Und genau das wirkt.</h2>
+                    <p class="lead">Eine Segelyacht ist kein Hotel. Ein paar Tage lang teilst du Cockpit, Salon und Pantry mit vier bis sechs Menschen. Das ist die ehrliche Antwort auf die Frage, die sich fast alle stellen.</p>
+                    <ul class="space-points">
+                        <li><strong>Du schläfst in einer Doppelkabine.</strong><span>Wer mit wem eine Kabine teilt, besprechen wir vor dem Törn. Hast du besondere Wünsche, sag es uns im Erstgespräch.</span></li>
+                        <li><strong>Rückzug findest du trotzdem.</strong><span>Am Bug, beim Schwimmen in einer Bucht, bei einem Landgang – oder einfach in deiner Kabine.</span></li>
+                        <li><strong>Die Nähe ist Teil der Wirkung.</strong><span>Manche der wichtigsten Gespräche entstehen nicht im Coaching, sondern abends auf der hohen Kante – der Seite des Boots, die sich im Wind aus dem Wasser hebt – mit Blick übers Meer.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- COACHES -->
+        <section class="section" id="coaches" aria-labelledby="coaches-title">
+            <div class="wrap">
+                <span class="kicker">Deine Coaches</span>
+                <h2 id="coaches-title">Die Menschen, die das Boot steuern</h2>
+                <p class="lead">Bei SailingX sind Coaching und Schiffsführung in denselben Händen. Du weißt vorher, mit wem du die Tage an Bord verbringst.</p>
+                <div class="coaches-grid">
+                    <article class="coach reveal">
+                        <div class="avatar" aria-hidden="true">CA</div>
+                        <span class="role">Coach &amp; Skipper · Gründer</span>
+                        <h3>Christian Auer</h3>
+                        <p>Über 20 Jahre Vertriebs-, Projekt- und Führungserfahrung, unter anderem in Führungspositionen internationaler Industrieunternehmen. Trainer bei LeadingX. Seit vielen Jahren auf dem Wasser, am liebsten in der Adria.</p>
+                        <p>An Bord steht er für Klarheit, Struktur und Ergebnisse – und dafür, dass du dein Thema nicht nur besprichst, sondern bewegst.</p>
+                        <div class="tags"><span>Führung</span><span>Vertrieb</span><span>Performance</span><span>C-Level</span></div>
+                    </article>
+                    <article class="coach reveal">
+                        <div class="avatar" aria-hidden="true">SJ</div>
+                        <span class="role">Coach</span>
+                        <h3>Stefanie Jirgal</h3>
+                        <p>Wirtschaftsmediatorin mit Schwerpunkt Kommunikation, Teamentwicklung und Reflexion. Sie hört genau hin, auch auf das, was zwischen den Zeilen steht.</p>
+                        <p>An Bord sorgt sie dafür, dass aus Erlebtem Erkenntnis wird – und dass Spannungen zur Sprache kommen, bevor sie Energie kosten.</p>
+                        <div class="tags"><span>Kommunikation</span><span>Konfliktlösung</span><span>Teamentwicklung</span><span>Reflexion</span></div>
+                    </article>
+                    <article class="coach pool reveal">
+                        <div class="avatar" aria-hidden="true">+</div>
+                        <span class="role">Crew nach Bedarf</span>
+                        <h3>Die passende Crew für euer Thema</h3>
+                        <p>Für Teamtörns holen wir bei Bedarf weitere Trainerinnen und Trainer aus dem LeadingX-Netzwerk an Bord – je nachdem, was euer Team gerade braucht.</p>
+                        <div class="tags"><span>LeadingX-Netzwerk</span><span>Teamtörns</span></div>
+                    </article>
+                </div>
+                <div class="coach-quote reveal">
+                    <span class="mark" aria-hidden="true">“</span>
+                    <div>
+                        <blockquote>Was Christian für mich ausmacht? Sein Vertriebsbackground, extreme Bodenständigkeit, eine direkte und ehrliche Kommunikation und vor allem eine Arbeitsweise, bei der man selbst Fehler und Blockaden erkennt, ohne sie eingeredet zu bekommen.</blockquote>
+                        <cite><strong>Simon</strong> · Unternehmer</cite>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- REFERENZEN -->
+        <section class="section refs" id="referenzen" aria-labelledby="refs-title">
+            <div class="wrap">
+                <span class="kicker">Stimmen von Bord</span>
+                <h2 id="refs-title">Was Teilnehmende mitnehmen</h2>
+                <div class="refs-grid">
+                    <article class="ref reveal">
+                        <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+                        <h3>„Wertvolle Impulse und neue Perspektiven“</h3>
+                        <p>Besonders spannend war es für mich, da ich vorher noch keine Berührungspunkte mit dem Segeln hatte, mich auf etwas Unbekanntes einzulassen und diese Herausforderung gemeinsam mit einer Gruppe aus neuen Menschen anzugehen.</p>
+                        <p>Auch das Coaching, in diesem besonderen Setting, hat mir wertvolle Impulse und neue Perspektiven eröffnet, die mir sowohl persönlich als auch beruflich einen Mehrwert bieten.</p>
+                        <footer><span class="ini" aria-hidden="true">E</span><span class="who"><strong>Emma</strong><span>Teilnehmerin</span></span></footer>
+                    </article>
+                    <article class="ref reveal">
+                        <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+                        <h3>„Ein rundum inspirierendes Erlebnis!“</h3>
+                        <p>Die Kombination aus Segeln und persönlichem Coaching hat mir neue Perspektiven eröffnet und viele wertvolle Erkenntnisse gebracht. Die einfühlsame Begleitung von Christian Auer und die passenden Impulse haben besonders dazu beigetragen.</p>
+                        <p>Ich nehme viel für meinen persönlichen und beruflichen Alltag mit – eine klare Empfehlung!</p>
+                        <footer><span class="ini" aria-hidden="true">T</span><span class="who"><strong>Thomas</strong><span>Angestellter, Teilnehmer</span></span></footer>
+                    </article>
+                    <article class="ref reveal">
+                        <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+                        <h3>„Unglaubliche Ergebnisse“</h3>
+                        <p>Mehrere 1:1-Sessions mit Christian als Mentor, als auch eine Woche mit ihm auf einem Segelschiff inklusive Mentoring fernab vom Büroalltag haben bei mir schon unglaubliche Ergebnisse erzielt.</p>
+                        <p>Von falschen Glaubenssätzen, die mich in meinem Business zurückgehalten haben, bis hin zu einem Alltag, in dem mein Business keinen Spaß mehr gemacht hat: Nach gerade mal ein paar Sessions hat sich das alles für mich gelöst.</p>
+                        <footer><span class="ini" aria-hidden="true">S</span><span class="who"><strong>Simon</strong><span>Unternehmer</span></span></footer>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- TERMINE & INVESTITION -->
+        <section class="section" id="termine" aria-labelledby="termine-title">
+            <div class="wrap">
+                <span class="kicker">Termine &amp; Investition</span>
+                <h2 id="termine-title">Fester Termin oder dein eigener</h2>
+                <div class="dates-grid">
+                    <div class="date-card open reveal">
+                        <span class="badge">Offener Törn</span>
+                        <h3>Nächster Termin</h3>
+                        <p class="when">Letzte Septemberwoche 2027</p>
+                        <p>Ab Marina Kaštela, Kroatien. Vier bis sechs Teilnehmende aus unterschiedlichen Unternehmen, die an ihren eigenen Themen arbeiten. Die Plätze vergeben wir nach dem Erstgespräch.</p>
+                        <a href="mailto:office@sailingx.at?subject=Anfrage%20offener%20T%C3%B6rn%20September%202027" class="btn btn-gold">Platz anfragen <span class="arrow" aria-hidden="true">→</span></a>
+                    </div>
+                    <div class="date-card reveal">
+                        <span class="badge">Individuell</span>
+                        <h3>Dein Termin</h3>
+                        <p class="when">Nach Absprache</p>
+                        <p>Für dein Führungsteam, deinen Vorstand oder eine Gruppe aus deinem Netzwerk. Plane drei bis neun Monate Vorlauf ein – den genauen Termin legen wir gemeinsam fest.</p>
+                        <a href="mailto:office@sailingx.at?subject=Anfrage%20eigener%20T%C3%B6rn" class="btn btn-outline">Eigenen Termin anfragen <span class="arrow" aria-hidden="true">→</span></a>
+                    </div>
+                </div>
+
+                <div class="invest reveal">
+                    <div>
+                        <h3>Was ein Törn kostet</h3>
+                        <p style="color: var(--navy-soft);">Einen Pauschalpreis nennen wir hier bewusst nicht. Jeder Törn setzt sich aus mehreren Bausteinen zusammen – und die besprechen wir lieber persönlich als im Kleingedruckten.</p>
+                    </div>
+                    <div>
                         <ul>
-                            <li>Intensives Teambuilding</li>
-                            <li>Definition von Teamrollen</li>
-                            <li>Schaffung eines "Wir"</li>
-                            <li>Aufarbeitung von Konflikten</li>
-                            <li>Zusammenwachsen durch gemeinsame Herausforderungen</li>
+                            <li>Dauer des Törns</li>
+                            <li>Termin und Saison (Charterkosten)</li>
+                            <li>Anzahl der Teilnehmenden</li>
+                            <li>Coaching und Schiffsführung</li>
+                            <li>Individuell gewünschte Leistungen</li>
                         </ul>
+                        <p class="note">Weil wir mit höchstens sechs Teilnehmenden segeln, ist der Rahmen persönlich – und die Kosten verteilen sich auf eine kleine Crew. Nach dem Erstgespräch bekommst du eine Aufstellung, die genau zu deiner Anfrage passt.</p>
                     </div>
+                </div>
+
+                <div class="facts reveal">
+                    <h3>Auf einen Blick</h3>
+                    <dl>
+                        <div><dt>Dauer</dt><dd>4 bis 7 Tage, je nach Format</dd></div>
+                        <div><dt>Revier</dt><dd>Kroatien, Start ab Marina Kaštela – nahe dem Flughafen Split</dd></div>
+                        <div><dt>Yacht</dt><dd>Moderne Segelyachten (45–56 Fuß) mit Doppelkabinen</dd></div>
+                        <div><dt>Crew</dt><dd>4 bis 6 Teilnehmende plus Coaches</dd></div>
+                        <div><dt>Segelkenntnisse</dt><dd>Keine nötig – nur die Bereitschaft, mitzuarbeiten</dd></div>
+                        <div><dt>Verpflegung</dt><dd>Kroatische Küche und Bordküche. Abgenommen hat dabei noch niemand.</dd></div>
+                    </dl>
                 </div>
             </div>
         </section>
-    </div>
 
-    <div class="band usps-band">
-        <section class="section usps">
-            <h2>Deine Vorteile</h2>
-            <div class="usps-grid">
-                <div class="usp-card">
-                    <h3>🌊 Einzigartige Symbiose</h3>
-                    <p>Die herausragende Kombination aus dem Abenteuer des Segelns und tiefgreifendem, professionell begleiteten Coaching.</p>
+        <!-- FAQ -->
+        <section class="section faq" id="faq" aria-labelledby="faq-title" style="background: var(--sand);">
+            <div class="wrap faq-grid">
+                <div class="faq-side">
+                    <span class="kicker">Häufige Fragen</span>
+                    <h2 id="faq-title">Was du vor der Anfrage wissen willst</h2>
+                    <p>Ein Törn ist für viele etwas Neues: Reise, Meer, Segeln, fremde Menschen, wenig Platz. Hier beantworten wir die Fragen, die uns am häufigsten gestellt werden. Alles Weitere klären wir gern im Erstgespräch.</p>
+                    <a href="#kontakt" class="btn btn-navy">Erstgespräch anfragen <span class="arrow" aria-hidden="true">→</span></a>
                 </div>
-
-                <div class="usp-card">
-                    <h3>🤝 Exklusives Netzwerk</h3>
-                    <p>Austausch mit Gleichgesinnten - Unternehmer, Führungskräfte und Experten in einem moderierten Setting.</p>
-                </div>
-
-                <div class="usp-card">
-                    <h3>⛵ Inspirierende Lernumgebung</h3>
-                    <p>Das Segeln ist aktiver Teil des Coachings. Lerne trotz Gegenwind den Kurs zu halten.</p>
+                <div class="faq-list">
+                    <details>
+                        <summary>Ich habe noch nie gesegelt. Ist das ein Problem?</summary>
+                        <div class="answer"><p>Nein. Segelkenntnisse brauchst du keine. Du lernst an Bord, was du brauchst, und packst mit an – beim Segelsetzen, an der Leine, vielleicht auch am Steuer. Die Verantwortung für das Boot liegt bei uns. Gerade wer zum ersten Mal segelt, erlebt oft besonders deutlich, was Vertrauen und klare Kommunikation bewirken.</p></div>
+                    </details>
+                    <details>
+                        <summary>Was wird von mir erwartet?</summary>
+                        <div class="answer"><p>Die Bereitschaft, mitzuarbeiten und dich einzulassen: auf dein Thema, auf das Coaching und auf das Leben an Bord. SailingX ist keine Woche zum Zurücklehnen. Wer vor allem Sonne an Deck sucht, ist auf einem Charterurlaub besser aufgehoben.</p></div>
+                    </details>
+                    <details>
+                        <summary>Was ist, wenn ich seekrank werde?</summary>
+                        <div class="answer"><p>Sprich es im Erstgespräch an, dann planen wir es mit ein. Wir segeln wetterabhängig, die Etappen passen wir der Crew an, und die kroatische Küste bietet viele geschützte Buchten. Gegen Seekrankheit gibt es außerdem bewährte Mittel und einfache Verhaltensregeln, die wir dir vor dem Törn mitgeben.</p></div>
+                    </details>
+                    <details>
+                        <summary>Wie sicher ist das?</summary>
+                        <div class="answer"><p>Sicherheit hat an Bord Vorrang vor jedem Programmpunkt. Zu Beginn bekommst du eine Sicherheitseinweisung, Rettungswesten sind für alle an Bord. Wir segeln nur bei passenden Bedingungen und entscheiden jeden Tag neu, welche Route sinnvoll ist.</p></div>
+                    </details>
+                    <details>
+                        <summary>Wo schlafe ich – und mit wem?</summary>
+                        <div class="answer"><p>In einer Doppelkabine der Yacht. Wer mit wem eine Kabine teilt, besprechen wir vor dem Törn. Wenn dir dabei etwas wichtig ist, sag es uns im Erstgespräch – wir schauen, was in deiner Konstellation möglich ist.</p></div>
+                    </details>
+                    <details>
+                        <summary>Und wenn jemand schnarcht?</summary>
+                        <div class="answer"><p>Dann helfen Ohrstöpsel – pack sie ruhig ein. Im Ernst: Die Nähe an Bord ist ungewohnt, aber sie gehört dazu. Und genau dafür gibt es Rückzugsorte: den Bug, eine Bucht zum Schwimmen, einen Landgang.</p></div>
+                    </details>
+                    <details>
+                        <summary>Was passiert, wenn es an Bord Spannungen gibt?</summary>
+                        <div class="answer"><p>Dann sprechen wir sie an. Wo Menschen auf engem Raum zusammenleben, entstehen Reibungen – das ist normal und oft sogar wertvolles Material für das Coaching. Mit einer Wirtschaftsmediatorin an Bord bleiben Konflikte nicht lange unausgesprochen.</p></div>
+                    </details>
+                    <details>
+                        <summary>Wie komme ich zur Yacht?</summary>
+                        <div class="answer"><p>Der Törn startet in der Marina Kaštela, wenige Kilometer vom Flughafen Split entfernt. Alle Details zu Anreise, Treffpunkt und Packliste bekommst du rechtzeitig vor dem Törn.</p></div>
+                    </details>
+                    <details>
+                        <summary>Was kostet ein Törn?</summary>
+                        <div class="answer"><p>Das hängt von Dauer, Termin, Crewgröße und den gewünschten Leistungen ab. Nach dem Erstgespräch bekommst du eine individuelle Aufstellung. <a href="#termine" class="text-link">Mehr zur Investition</a></p></div>
+                    </details>
+                    <details>
+                        <summary>Kann ich mit meinem Team kommen?</summary>
+                        <div class="answer"><p>Ja. Für Führungsteams, Vorstände oder Gruppen aus deinem Netzwerk stellen wir einen eigenen Törn mit eigenem Termin zusammen – inklusive Themen, die euch als Team gerade beschäftigen. <a href="#formate" class="text-link">Zum eigenen Törn</a></p></div>
+                    </details>
                 </div>
             </div>
         </section>
-    </div>
 
-    <section class="section" id="referenzen">
-        <h2>Das sagen unsere Teilnehmer</h2>
-        <p class="testimonials-intro">Echte Rückmeldungen von Teilnehmerinnen und Teilnehmern unserer SailingX-Törns.</p>
-
-        <article class="review-featured">
-            <div class="review-meta">
-                <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
-                <div class="review-footer">
-                    <div class="avatar" aria-hidden="true">E</div>
-                    <div>
-                        <span class="review-author">Emma</span>
-                    </div>
-                </div>
-                <span class="review-label">SailingX-Woche</span>
+        <!-- KONTAKT -->
+        <section class="section final" id="kontakt" aria-labelledby="kontakt-title">
+            <div class="wrap">
+                <span class="kicker">Erstgespräch</span>
+                <h2 id="kontakt-title">Lass uns klären, ob SailingX zu dir passt.</h2>
+                <p>Im Erstgespräch sprechen wir über dein Anliegen, das passende Format und mögliche Termine. Unverbindlich – und ehrlich, wenn es nicht passt.</p>
+                <a href="mailto:office@sailingx.at?subject=Erstgespr%C3%A4ch%20SailingX" class="btn btn-gold">Erstgespräch anfragen <span class="arrow" aria-hidden="true">→</span></a>
+                <p class="alt">oder direkt an <a href="mailto:office@sailingx.at">office@sailingx.at</a></p>
+                <p class="claim">Nimm das Steuer selbst in die Hand.</p>
             </div>
-            <div>
-                <p class="review-highlight" style="text-align:left; margin-left:0; max-width:none;">„Eine Erfahrung die ich definitiv nur weiterempfehlen kann!“</p>
-                <div class="review-text">
-                    <p>Die SailingX - Woche war für mich eine sehr bereichernde Erfahrung. Besonders spannend war es für mich, da ich vorher noch keine Berührungspunkte mit dem Segeln hatte, mich auf etwas Unbekanntes einzulassen und diese Herausforderung gemeinsam mit einer Gruppe aus neuen Menschen anzugehen. Die Kombination aus Segeln, neuen Erfahrungen und einem inspirierenden Umfeld hat diese Woche für mich einzigartig gemacht. Auch das Coaching, in diesem besonderen Setting, hat mir wertvolle Impulse und neue Perspektiven eröffnet, die mir sowohl persönlich als auch beruflich einen Mehrwert bieten. Ich habe für mich gemerkt, dass man sich durch die Ruhe auf dem Wasser und die Distanz zum Alltag viel offener auf das Coaching einlassen kann. Gleichzeitig bietet das Segeln die Möglichkeit, die besprochenen Themen in Ruhe zu reflektieren und die gewonnen Denkanstöße wirken zu lassen.</p>
-                    <p>Insgesamt eine Woche mit großem Mehrwert, vielen schönen Begegnungen und wertvollen Erfahrungen! Vielen Dank dafür an Christian Auer und das gesamte Team für diese besondere Zeit. Eine Erfahrung die ich definitiv nur weiterempfehlen kann!</p>
-                </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="footer-top">
+                <img src="images/logo-hell.png" alt="SailingX" width="396" height="200" loading="lazy">
+                <nav class="footer-links" aria-label="Fußzeile">
+                    <a href="#toern">Der Törn</a>
+                    <a href="#ablauf">Ablauf</a>
+                    <a href="#coaches">Coaches</a>
+                    <a href="#termine">Termine</a>
+                    <a href="#faq">FAQ</a>
+                    <a href="academy/">Online-Segelkurs</a>
+                </nav>
             </div>
-        </article>
-
-        <div class="reviews-grid">
-            <article class="review-card">
-                <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
-                <div class="review-text">
-                    <p>Ein rundum inspirierendes Erlebnis! Die Kombination aus Segeln und persönlichem Coaching hat mir neue Perspektiven eröffnet und viele wertvolle Erkenntnisse gebracht. Die einfühlsame Begleitung von Christian Auer und die passenden Impulse haben besonders dazu beigetragen. Ich nehme viel für meinen persönlichen und beruflichen Alltag mit – eine klare Empfehlung!</p>
-                </div>
-                <div class="review-footer">
-                    <div class="avatar" aria-hidden="true">T</div>
-                    <div>
-                        <span class="review-author">Thomas</span>
-                    </div>
-                </div>
-            </article>
-
-            <article class="review-card">
-                <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
-                <div class="review-text">
-                    <p>Ein fantastisches Erlebnis. Das Segeln war auch ohne Vorkenntnisse überhaupt kein Problem – ich wurde super abgeholt und fühlte mich absolut sicher. Die Ruhe auf dem Boot bietet Raum zur Sortierung der eigenen Gedanken. Auf dieser Basis ist vieles Möglich und mit der Unterstützung von Christian werden Ziele greifbar.</p>
-                </div>
-                <div class="review-footer">
-                    <div class="avatar" aria-hidden="true">A</div>
-                    <div>
-                        <span class="review-author">Andrea</span>
-                    </div>
-                </div>
-            </article>
-
-            <article class="review-card">
-                <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
-                <div class="review-text" data-clamp>
-                    <p>Egal wo man mit seinem Business steht, wer mit Christian nicht zusammenarbeitet verpasst die Chance aktiv weiter voran zu kommen, garantiert. Mehrere 1:1 Sessions mit Ihm als Mentor, als auch eine Woche mit ihm auf einem Segelschiff inklusive Mentoring fernab vom Büroalltag haben bei mir schon unglaubliche Ergebnisse gezielt. Von falschen Glaubenssätzen, die mich in meinem Business zurück gehalten haben, damit verbundenem schlechten Umsatz trotz guter Arbeit bis hinzu einem Alltag, in dem mein Business keinen Spaß mehr gemacht hat. Nach gerade mal ein paar Sessions hat sich das alles für mich gelöst. Energie und Motivation, die ich noch anfangs an meinem Business hatte kommt zurück und plötzlich kommen erste Anfragen automatisch rein.</p>
-                    <p>Was Christian für mich ausmacht? Sein Vertriebsbackground, extreme Bodenständigkeit, eine direkte und ehrliche Kommunikation und vor allem eine Arbeitsweise, bei der man selbst Fehler und Blockaden erkennt ohne es eingeredet zu bekommen.</p>
-                    <p>Auf weitere Erfolgreiche Jahre der Zusammenarbeit!</p>
-                </div>
-                <div class="review-footer">
-                    <div class="avatar" aria-hidden="true">S</div>
-                    <div>
-                        <span class="review-author">Simon</span>
-                    </div>
-                </div>
-            </article>
+            <div class="footer-bottom">
+                <span>© 2026 SailingX – ein Programm von LeadingX · Alle Fotos: echte Aufnahmen unserer Törns, nicht KI-generiert.</span>
+                <span><a href="impressum.html" style="color: inherit;">Impressum</a> · <a href="datenschutz.html" style="color: inherit;">Datenschutz</a></span>
+            </div>
         </div>
-    </section>
-
-    <div class="band band-light">
-        <section class="section details" id="details">
-            <h2>Die Details</h2>
-            <div class="onboard-grid">
-                <figure>
-                    <div class="photo"><img src="images/yacht-marina.jpg" alt="Unsere Segelyacht am Steg in der Marina" loading="lazy" width="1200" height="675"></div>
-                    <figcaption>Die Yacht</figcaption>
-                </figure>
-                <figure>
-                    <div class="photo"><img src="images/salon.jpg" alt="Heller Salon mit Pantry und Sitzecke unter Deck" loading="lazy" width="1200" height="675"></div>
-                    <figcaption>Der Salon</figcaption>
-                </figure>
-                <figure>
-                    <div class="photo"><img src="images/kabine.jpg" alt="Doppelkabine an Bord" loading="lazy" width="1200" height="675"></div>
-                    <figcaption>Die Kabinen</figcaption>
-                </figure>
-            </div>
-            <div class="details-content">
-                <div class="detail-item">
-                    <h3>Dauer</h3>
-                    <p>4-7 Tage Törns je nach Bedarf und Setting</p>
-                </div>
-
-                <div class="detail-item">
-                    <h3>Destination</h3>
-                    <p>Kroatien - Marina Kastela</p>
-                </div>
-
-                <div class="detail-item">
-                    <h3>Unterbringung</h3>
-                    <p>Moderne Segelyachten (45-56 Fuß) mit Doppelkabinen</p>
-                </div>
-
-                <div class="detail-item">
-                    <h3>Expertise an Bord</h3>
-                    <p>Zertifizierte Coaches & Trainer mit Spezialisierung in Leadership, Entrepreneurship, Mindset-Training, Psychologie und Change Management</p>
-                </div>
-
-                <div class="detail-item">
-                    <h3>Segelkenntnisse</h3>
-                    <p>Es ist keinerlei Vorerfahrung nötig, nur der Wille etwas Neues zu lernen und mitzuarbeiten</p>
-                </div>
-
-                <div class="detail-item">
-                    <h3>Investition</h3>
-                    <p>Abhängig von der gewünschten Dauer des Törns, der individuell gewünschten Leistungen, der Crewanzahl und dem Termin (saisonale Preisgestaltung bei den Charterkosten) ergeben sich unterschiedliche Investitionsbeträge. Wir erstellen dir gerne eine Aufstellung zu genau deiner Anforderung.</p>
-                </div>
-
-                <div class="detail-item">
-                    <h3>Termine</h3>
-                    <p>Terminliche Vereinbarungen mit Unternehmen für interne Törns können 3-9 Monate vor dem gewünschten Veranstaltungstermin getroffen werden. Offene Törns (unternehmensübergreifende finden im September statt). Generell findet die finale Terminfindung immer in Abstimmung mit Euch statt.</p>
-                </div>
-
-                <div class="detail-item">
-                    <h3>Verpflegung</h3>
-                    <p>Alles was die kroatische Küche & die Seemannskost hergibt und auszeichnet. Habe noch nie beim Törn abgenommen ;-)</p>
-                </div>
-            </div>
-        </section>
-    </div>
-
-    <section class="cta-section" id="kontakt">
-        <h2>Mutig genug etwas Neues zu wagen?</h2>
-        <p style="font-size: 1.2rem; margin-bottom: 2rem; color: white;">
-            Vereinbare ein kostenloses Erstgespräch und erfahre mehr über Sailing X
-        </p>
-        <a href="mailto:office@sailingx.at" class="cta-button">Jetzt Kontakt aufnehmen</a>
-    </section>
-
-    <footer>
-        <p>© 2026 Sailing X - Ein LeadingX Programm</p>
-        <p style="margin-top: 10px; font-size: 0.9rem;">Transformatives Coaching auf hoher See</p>
-        <p style="margin-top: 20px; font-size: 0.9rem;"><a href="impressum.html" style="color: white; text-decoration: none; margin: 0 10px;">Impressum</a> | <a href="datenschutz.html" style="color: white; text-decoration: none; margin: 0 10px;">Datenschutz</a></p>
     </footer>
 
+    <div class="mobile-cta" id="mobileCta">
+        <a href="#kontakt" class="btn btn-gold">Erstgespräch anfragen <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+
     <script>
-        document.querySelectorAll('.review-text[data-clamp]').forEach(function (el) {
-            el.classList.add('is-clamped');
-            if (el.scrollHeight <= el.clientHeight + 4) {
-                el.classList.remove('is-clamped');
-                return;
-            }
-            var btn = document.createElement('button');
-            btn.type = 'button';
-            btn.className = 'review-toggle';
-            btn.textContent = 'Ganzen Bericht lesen';
-            btn.setAttribute('aria-expanded', 'false');
-            btn.addEventListener('click', function () {
-                var open = el.classList.toggle('is-clamped') === false;
-                btn.textContent = open ? 'Weniger anzeigen' : 'Ganzen Bericht lesen';
-                btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        (function () {
+            var body = document.body;
+            var toggle = document.querySelector('.nav-toggle');
+            var nav = document.getElementById('nav');
+
+            toggle.addEventListener('click', function () {
+                var open = body.classList.toggle('nav-open');
+                toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+                toggle.setAttribute('aria-label', open ? 'Menü schließen' : 'Menü öffnen');
             });
-            el.after(btn);
-        });
+            nav.addEventListener('click', function (e) {
+                if (e.target.closest('a')) {
+                    body.classList.remove('nav-open');
+                    toggle.setAttribute('aria-expanded', 'false');
+                    toggle.setAttribute('aria-label', 'Menü öffnen');
+                }
+            });
+
+            // Sanftes Einblenden
+            var items = document.querySelectorAll('.reveal');
+            if ('IntersectionObserver' in window) {
+                var io = new IntersectionObserver(function (entries) {
+                    entries.forEach(function (entry) {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('in');
+                            io.unobserve(entry.target);
+                        }
+                    });
+                }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+                items.forEach(function (el) { io.observe(el); });
+            } else {
+                items.forEach(function (el) { el.classList.add('in'); });
+            }
+
+            // Mobiler Kontakt-Button: nach dem Hero einblenden, beim Kontaktbereich ausblenden
+            var cta = document.getElementById('mobileCta');
+            var hero = document.querySelector('.hero');
+            var contact = document.getElementById('kontakt');
+            function updateCta() {
+                var pastHero = hero.getBoundingClientRect().bottom < 0;
+                var atContact = contact.getBoundingClientRect().top < window.innerHeight;
+                cta.classList.toggle('show', pastHero && !atContact);
+            }
+            window.addEventListener('scroll', updateCta, { passive: true });
+            updateCta();
+        })();
     </script>
 
 </body>
