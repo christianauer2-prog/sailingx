@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SailingX – Coaching auf See für Führungskräfte und Unternehmer | Kroatien</title>
-    <meta name="description" content="Coaching-Törn für Unternehmerinnen, Unternehmer und Führungskräfte: 4–7 Tage auf einer Segelyacht in Kroatien, 4–6 Teilnehmende, Coaching zu deinem Thema. Keine Segelkenntnisse nötig.">
+    <title>Coaching-Segeltörn für Führungskräfte in Kroatien | SailingX</title>
+    <meta name="description" content="Coaching-Segeltörn für Führungskräfte, Unternehmerinnen und Unternehmer: 4–7 Tage auf einer Yacht in Kroatien, max. 6 Teilnehmende. Ohne Segelkenntnisse.">
     <meta name="theme-color" content="#0e2a3b">
     <link rel="canonical" href="https://sailingx.at/">
 
     <meta property="og:type" content="website">
     <meta property="og:locale" content="de_AT">
     <meta property="og:site_name" content="SailingX">
-    <meta property="og:title" content="SailingX – Coaching auf See">
-    <meta property="og:description" content="Montagfrüh. Dein Schreibtisch ist derselbe. Dein Blick darauf nicht. Coaching-Törns für Führungskräfte und Unternehmer in Kroatien.">
+    <meta property="og:title" content="Coaching-Segeltörn für Führungskräfte in Kroatien | SailingX">
+    <meta property="og:description" content="Montagfrüh. Dein Schreibtisch ist derselbe. Dein Blick darauf nicht. Coaching-Segeltörns für Führungskräfte, Unternehmerinnen und Unternehmer in Kroatien.">
     <meta property="og:url" content="https://sailingx.at/">
     <meta property="og:image" content="https://sailingx.at/images/hero-sonnenuntergang.jpg">
 
@@ -21,38 +21,249 @@
     <link rel="preload" as="image" href="images/hero-sonnenuntergang.jpg">
 
     <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@graph": [
-            {
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://sailingx.at/#org",
+            "name": "SailingX",
+            "url": "https://sailingx.at/",
+            "logo": "https://sailingx.at/logo.png",
+            "email": "office@sailingx.at",
+            "parentOrganization": {
                 "@type": "Organization",
-                "@id": "https://sailingx.at/#org",
-                "name": "SailingX",
-                "url": "https://sailingx.at/",
-                "logo": "https://sailingx.at/logo.png",
-                "email": "office@sailingx.at",
-                "parentOrganization": { "@type": "Organization", "name": "LeadingX" }
-            },
-            {
-                "@type": "Service",
-                "name": "Coaching-Törn auf See",
-                "serviceType": "Coaching für Führungskräfte und Unternehmer",
-                "provider": { "@id": "https://sailingx.at/#org" },
-                "areaServed": ["AT", "DE"],
-                "audience": { "@type": "BusinessAudience", "name": "Unternehmerinnen, Unternehmer und Führungskräfte" },
-                "description": "Vier bis sieben Tage auf einer Segelyacht in Kroatien mit Coaching zu deinem Thema. Vier bis sechs Teilnehmende, keine Segelkenntnisse nötig."
-            },
-            {
-                "@type": "FAQPage",
-                "mainEntity": [
-                    { "@type": "Question", "name": "Ich habe noch nie gesegelt. Ist das ein Problem?", "acceptedAnswer": { "@type": "Answer", "text": "Nein. Segelkenntnisse brauchst du keine. Du lernst an Bord, was du brauchst, und packst mit an. Die Verantwortung für das Boot liegt bei uns." } },
-                    { "@type": "Question", "name": "Was wird von mir erwartet?", "acceptedAnswer": { "@type": "Answer", "text": "Die Bereitschaft, mitzuarbeiten und dich einzulassen: auf dein Thema, das Coaching und das Leben an Bord." } },
-                    { "@type": "Question", "name": "Was kostet ein Törn?", "acceptedAnswer": { "@type": "Answer", "text": "Die Investition hängt von Dauer, Termin, Crewgröße und gewünschten Leistungen ab. Nach dem Erstgespräch bekommst du eine individuelle Aufstellung." } },
-                    { "@type": "Question", "name": "Kann ich mit meinem Team kommen?", "acceptedAnswer": { "@type": "Answer", "text": "Ja. Für Führungsteams, Vorstände oder Gruppen aus deinem Netzwerk stellen wir einen eigenen Törn mit eigenem Termin zusammen." } }
-                ]
+                "name": "LeadingX"
             }
-        ]
-    }
+        },
+        {
+            "@type": "Person",
+            "@id": "https://sailingx.at/#christian-auer",
+            "name": "Christian Auer",
+            "jobTitle": "Coach & Skipper, Gründer von SailingX",
+            "worksFor": {
+                "@id": "https://sailingx.at/#org"
+            },
+            "knowsAbout": [
+                "Leadership",
+                "Führung",
+                "Vertrieb",
+                "Performance"
+            ],
+            "sameAs": [
+                "https://christianauer.at/"
+            ]
+        },
+        {
+            "@type": "Person",
+            "@id": "https://sailingx.at/#stefanie-jirgal",
+            "name": "Stefanie Jirgal",
+            "jobTitle": "Coach & Co-Skipperin",
+            "memberOf": {
+                "@id": "https://sailingx.at/#org"
+            },
+            "knowsAbout": [
+                "Wirtschaftsmediation",
+                "Teamentwicklung",
+                "Moderation von Gruppenprozessen",
+                "Kommunikation"
+            ],
+            "sameAs": [
+                "https://loesungsorientiert.at"
+            ]
+        },
+        {
+            "@type": "Service",
+            "name": "Coaching-Segeltörn für Führungskräfte",
+            "serviceType": "Leadership-Coaching auf einem Segeltörn",
+            "provider": {
+                "@id": "https://sailingx.at/#org"
+            },
+            "brand": {
+                "@id": "https://sailingx.at/#org"
+            },
+            "areaServed": [
+                "AT",
+                "DE"
+            ],
+            "audience": {
+                "@type": "BusinessAudience",
+                "name": "Führungskräfte, Unternehmerinnen und Unternehmer, Geschäftsführerinnen und Geschäftsführer"
+            },
+            "description": "SailingX ist ein Coaching-Format von LeadingX: Führungskräfte, Unternehmerinnen und Unternehmer arbeiten vier bis sieben Tage auf einer Segelyacht in Kroatien an ihren eigenen Themen, begleitet von zwei Coaches, die zugleich das Boot führen.",
+            "availableChannel": {
+                "@type": "ServiceChannel",
+                "serviceLocation": {
+                    "@type": "Place",
+                    "name": "Marina Kaštela",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Kaštela",
+                        "addressCountry": "HR"
+                    }
+                }
+            },
+            "employee": [
+                {
+                    "@id": "https://sailingx.at/#christian-auer"
+                },
+                {
+                    "@id": "https://sailingx.at/#stefanie-jirgal"
+                }
+            ]
+        },
+        {
+            "@type": "Event",
+            "name": "Leadership-Törn SailingX",
+            "description": "Offener Coaching-Segeltörn für Führungskräfte, Unternehmerinnen und Unternehmer: vier bis sechs Teilnehmende aus unterschiedlichen Unternehmen, Start ab Marina Kaštela, Kroatien.",
+            "startDate": "2027-09-25",
+            "endDate": "2027-10-02",
+            "eventStatus": "https://schema.org/EventScheduled",
+            "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+            "location": {
+                "@type": "Place",
+                "name": "Marina Kaštela",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Kaštela",
+                    "addressCountry": "HR"
+                }
+            },
+            "image": [
+                "https://sailingx.at/images/hero-sonnenuntergang.jpg"
+            ],
+            "organizer": {
+                "@id": "https://sailingx.at/#org"
+            },
+            "performer": [
+                {
+                    "@id": "https://sailingx.at/#christian-auer"
+                },
+                {
+                    "@id": "https://sailingx.at/#stefanie-jirgal"
+                }
+            ],
+            "url": "https://sailingx.at/#termine"
+        },
+        {
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Ich habe noch nie gesegelt. Ist das ein Problem?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Nein. Segelkenntnisse brauchst du keine. Du lernst an Bord, was du brauchst, und packst mit an – beim Segelsetzen, an der Leine, vielleicht auch am Steuer. Die Verantwortung für das Boot liegt bei uns. Gerade wer zum ersten Mal segelt, erlebt oft besonders deutlich, was Vertrauen und klare Kommunikation bewirken."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Was wird von mir erwartet?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Die Bereitschaft, mitzuarbeiten und dich einzulassen: auf dein Thema, auf das Coaching und auf das Leben an Bord. SailingX ist keine Woche zum Zurücklehnen. Wer vor allem Sonne an Deck sucht, ist auf einem Charterurlaub besser aufgehoben."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Bleibt, was ich an Bord erzähle, an Bord?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Ja. Was du im Coaching und in den Gesprächen an Bord teilst, bleibt vertraulich. Das gilt für uns als Coaches und ist eine Vereinbarung, die die ganze Crew am ersten Tag gemeinsam trifft. Bei Teamtörns klären wir vorab mit allen, was in die Organisation zurückfließt und was nicht."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Kann ich zwischendurch fürs Büro erreichbar sein?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Wir legen die Handys für den Törn bewusst zur Seite und vereinbaren fixe Fenster für Erreichbarkeit. Aus Sicherheitsgründen sind wir an Bord natürlich immer erreichbar unter einer zentralen Telefonnummer."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Was ist, wenn ich seekrank werde?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Sprich es im Erstgespräch an, dann planen wir es mit ein. Wir segeln wetterabhängig, die Etappen passen wir der Crew an, und die kroatische Küste bietet viele geschützte Buchten. Gegen Seekrankheit gibt es außerdem bewährte Mittel und einfache Verhaltensregeln, die wir dir vor dem Törn mitgeben."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Wie sicher ist das?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Sicherheit hat an Bord Vorrang vor jedem Programmpunkt. Zu Beginn bekommst du eine Sicherheitseinweisung, Rettungswesten sind für alle an Bord. Wir segeln nur bei passenden Bedingungen und entscheiden jeden Tag neu, welche Route sinnvoll ist. Christian ist Skipper mit Befähigungsausweis FB3 und 15 Jahren Erfahrung in der Adria."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Wo schlafe ich – und mit wem?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "In einer Doppelkabine der Yacht. Wer mit wem eine Kabine teilt, besprechen wir vor dem Törn. Wenn dir dabei etwas wichtig ist, sag es uns im Erstgespräch – wir schauen, was in deiner Konstellation möglich ist."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Und wenn jemand schnarcht?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Dann helfen Ohrstöpsel – pack sie ruhig ein. Im Ernst: Die Nähe an Bord ist ungewohnt, aber sie gehört dazu. Und genau dafür gibt es Rückzugsorte: den Bug, eine Bucht zum Schwimmen, einen Landgang."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Was passiert, wenn es an Bord Spannungen gibt?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Dann sprechen wir sie an. Wo Menschen auf engem Raum zusammenleben, entstehen Reibungen – das ist normal und oft sogar wertvolles Material für das Coaching. Mit Stefanie Jirgal ist eine erfahrene Wirtschaftsmediatorin an Bord. Konflikte bleiben nicht lange unausgesprochen."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Wie komme ich zur Yacht?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Der Törn startet in der Marina Kaštela, wenige Kilometer vom Flughafen Split entfernt. Alle Details zu Anreise, Treffpunkt und Packliste bekommst du rechtzeitig vor dem Törn."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Was kostet ein Törn?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Das hängt von Dauer, Termin, Crewgröße und den gewünschten Leistungen ab. Nach dem Erstgespräch bekommst du eine individuelle Aufstellung."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Kann mein Unternehmen den Törn bezahlen – und was gilt bei Absage?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Eine Verrechnung an ein Unternehmen ist möglich. Die aktuellen Konditionen und Stornobedingungen übermitteln wir gerne nach dem Erstgespräch."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Kann ich mit meinem Team kommen?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Ja. Für Führungsteams, Vorstände oder Gruppen aus deinem Netzwerk stellen wir einen eigenen Törn mit eigenem Termin zusammen – inklusive Themen, die euch als Team gerade beschäftigen."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Ist ein Teamtörn dasselbe wie ein Teambuilding-Segeltörn?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Nein. Beim klassischen Teambuilding steht das gemeinsame Erlebnis im Vordergrund. Bei SailingX arbeitet ihr an euren echten Themen – Rollen, Konflikte, gemeinsame Ziele –, begleitet von zwei Coaches. Das Segeln liefert die Situationen, das Coaching macht daraus Veränderung."
+                    }
+                }
+            ]
+        }
+    ]
+}
     </script>
 
     <style>
@@ -263,7 +474,17 @@
         }
         .hero .wrap { position: relative; flex: 1; display: flex; flex-direction: column; justify-content: center; width: 100%; }
         .hero .kicker { color: var(--teal-light); }
-        .hero h1 {
+        .hero .hero-h1 {
+            font-family: var(--sans);
+            font-size: .78rem;
+            font-weight: 600;
+            line-height: 1.5;
+            letter-spacing: 0.18em;
+            color: var(--teal-light);
+            margin-bottom: 18px;
+        }
+        .hero-hook {
+            font-family: var(--serif);
             color: var(--white);
             font-size: clamp(2.6rem, 5.4vw, 4.4rem);
             font-weight: 400;
@@ -271,8 +492,8 @@
             max-width: 980px;
             letter-spacing: -0.02em;
         }
-        .hero h1 em { font-style: italic; color: #f3cf8f; }
-        .hero h1 .line { display: block; }
+        .hero-hook em { font-style: italic; color: #f3cf8f; }
+        .hero-hook .line { display: block; }
         .hero-sub {
             margin-top: 26px;
             max-width: 560px;
@@ -280,7 +501,10 @@
             line-height: 1.65;
             color: rgba(255,255,255,.88);
         }
-        .hero-actions { margin-top: 36px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+        .hero-actions { margin-top: 36px; display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-start; }
+        .cta-stack { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+        .cta-note { font-size: .85rem; color: rgba(255,255,255,.75); padding-left: 4px; }
+        .final .cta-note { display: block; margin-top: 14px; padding-left: 0; }
         .hero-facts {
             position: relative;
             border-top: 1px solid rgba(255,255,255,.18);
@@ -310,6 +534,16 @@
         }
 
         /* Intro / Leinen los */
+        .definition {
+            font-family: var(--serif);
+            font-size: clamp(1.25rem, 2vw, 1.55rem);
+            line-height: 1.5;
+            color: var(--navy);
+            max-width: 900px;
+            padding-bottom: 60px;
+            margin-bottom: 70px;
+            border-bottom: 1px solid var(--line);
+        }
         .intro-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 80px; align-items: center; }
         .pains { list-style: none; margin: 30px 0 34px; border-left: 2px solid var(--teal); }
         .pains li {
@@ -536,8 +770,19 @@
         .step .phase { font-size: .74rem; letter-spacing: .14em; text-transform: uppercase; color: var(--teal); font-weight: 600; }
         .step h3 { font-size: 1.25rem; margin: 6px 0 10px; }
         .step p { font-size: .97rem; color: var(--navy-soft); }
+        .result {
+            margin-top: 60px;
+            padding: 26px 30px;
+            border-left: 3px solid var(--gold);
+            background: var(--sand);
+            border-radius: 0 var(--radius) var(--radius) 0;
+            font-family: var(--serif);
+            font-size: 1.25rem;
+            line-height: 1.5;
+            color: var(--navy);
+        }
         .cta-inline {
-            margin-top: 70px;
+            margin-top: 30px;
             padding: 34px 40px;
             border-radius: var(--radius);
             border: 1px solid var(--line);
@@ -771,6 +1016,7 @@
             .reasons-photo .frame img { aspect-ratio: 16 / 10; }
             .intro-photo .frame img { aspect-ratio: 4 / 3.4; }
             .zoom-grid { grid-template-columns: 1fr; gap: 18px; margin-top: 40px; }
+            .definition { padding-bottom: 40px; margin-bottom: 50px; }
             .not-box { grid-template-columns: 1fr; gap: 24px; padding: 34px 28px; margin-top: 60px; }
             .formats-head { flex-direction: column; align-items: flex-start; gap: 10px; }
             .format-body { padding: 30px 26px 32px; }
@@ -802,9 +1048,12 @@
         @media (max-width: 520px) {
             .wrap { padding: 0 20px; }
             body { font-size: 1rem; }
-            .hero h1 { font-size: 2.45rem; }
+            .hero-hook { font-size: 2.45rem; }
             .hero-sub { font-size: 1.05rem; }
             .hero-actions .btn { width: 100%; justify-content: center; white-space: normal; text-align: center; }
+            .hero-actions, .cta-stack { width: 100%; }
+            .cta-stack { align-items: stretch; }
+            .cta-note { text-align: center; padding-left: 0; }
             .pains li { font-size: 1.18rem; }
             .facts dl { grid-template-columns: 1fr; }
             .main-nav { padding: 6px 20px 22px; }
@@ -837,19 +1086,22 @@
         <section class="hero" aria-label="Einleitung">
             <div class="hero-bg" role="img" aria-label="Segelyacht unter Segeln im Sonnenuntergang vor der kroatischen Küste"></div>
             <div class="wrap">
-                <span class="kicker">Coaching auf See</span>
-                <h1>
+                <h1 class="kicker hero-h1">Coaching-Segeltörn für Führungskräfte</h1>
+                <p class="hero-hook">
                     <span class="line">Montagfrüh.</span>
                     <span class="line">Dein Schreibtisch ist derselbe.</span>
                     <span class="line"><em>Dein Blick darauf nicht.</em></span>
-                </h1>
+                </p>
                 <p class="hero-sub">Der Grund liegt einige Seemeilen hinter dir: ein Coaching-Törn für Unternehmerinnen, Unternehmer und Führungskräfte – vier bis sieben Tage auf einer Segelyacht in Kroatien.</p>
                 <div class="hero-actions">
-                    <a href="#kontakt" class="btn btn-gold">Erstgespräch anfragen <span class="arrow" aria-hidden="true">→</span></a>
-                    <a href="#termine" class="btn btn-ghost">Nächster offener Törn: Ende September 2027</a>
+                    <span class="cta-stack">
+                        <a href="#kontakt" class="btn btn-gold">Erstgespräch anfragen <span class="arrow" aria-hidden="true">→</span></a>
+                        <span class="cta-note">30 Minuten · telefonisch oder per Video · kostenlos und unverbindlich</span>
+                    </span>
+                    <a href="#termine" class="btn btn-ghost">Nächster offener Törn: 25. September – 2. Oktober 2027</a>
                 </div>
             </div>
-            <span class="photo-note">Echtes Foto von unserem Törn – nicht KI-generiert</span>
+            <span class="photo-note">Unser Törn im September 2026, Kroatien</span>
             <div class="hero-facts">
                 <div class="wrap">
                     <ul>
@@ -864,6 +1116,9 @@
 
         <!-- LEINEN LOS -->
         <section class="section" id="toern">
+            <div class="wrap">
+                <p class="definition reveal">SailingX ist ein Coaching-Format von LeadingX: Führungskräfte, Unternehmerinnen und Unternehmer arbeiten vier bis sieben Tage auf einer Segelyacht in Kroatien an ihren eigenen Themen, begleitet von zwei Coaches, die zugleich das Boot führen.</p>
+            </div>
             <div class="wrap intro-grid">
                 <div class="reveal">
                     <span class="kicker">Dein Coaching-Törn mit SailingX</span>
@@ -873,7 +1128,7 @@
                         <li>Dein Kalender ist voll. Die wichtigste Frage steht nicht drin.</li>
                         <li>Deine Energie reicht für das Tagesgeschäft. Für mehr nicht.</li>
                     </ul>
-                    <p>SailingX holt dich aus diesem Takt: auf eine Segelyacht in Kroatien, mit Coaching, das sich nach deinen Themen richtet. Hier arbeitest du an dem, was gerade wirklich ansteht – mit Abstand zum Alltag und Zeit für Reflexion. <a href="#coaches" class="text-link">Die Menschen, die das Boot steuern, sind deine Coaches.</a></p>
+                    <p>SailingX holt dich aus diesem Takt: auf einen Coaching-Segeltörn in Kroatien, der sich nach deinen Themen richtet. Hier arbeitest du an dem, was gerade wirklich ansteht – mit Abstand zum Alltag und Zeit für Reflexion. <a href="#coaches" class="text-link">Die Menschen, die das Segelboot steuern, sind deine Coaches.</a></p>
                     <p>Segelkenntnisse benötigst du keine, nur die Bereitschaft mitzuarbeiten und dich einzulassen. Zwischen den Manövern hast du Zeit. Zum Reden. Zum Schweigen. Zum Nachdenken über die offene Entscheidung und darüber, wofür du deine Energie eigentlich brauchst.</p>
                 </div>
                 <figure class="photo intro-photo reveal">
@@ -892,8 +1147,8 @@
         <section class="section zoom" id="warum" aria-labelledby="zoom-title">
             <div class="wrap">
                 <span class="kicker">Warum auf See</span>
-                <h2 id="zoom-title">Zoom out: Abstand, der etwas verändert</h2>
-                <p class="lead">Segeln ersetzt keine Führungserfahrung. Es schafft eine Situation, in der sich zeigt, wie du führst – und was deine nächste Entscheidung braucht.</p>
+                <h2 id="zoom-title">Warum ein Segeltörn: Zoom out, der etwas verändert</h2>
+                <p class="lead">Segeln ist hier kein Selbstzweck. Es schafft eine Situation, in der sich zeigt, wie du führst – und was deine nächste Entscheidung braucht.</p>
                 <div class="zoom-grid">
                     <div class="zoom-item reveal">
                         <span class="num">01</span>
@@ -903,7 +1158,7 @@
                     <div class="zoom-item reveal">
                         <span class="num">02</span>
                         <h3>Dein Thema bestimmt den Törn</h3>
-                        <p>Eine neue Rolle? Eine offene Entscheidung? Ein Konflikt, der Energie kostet? Dein Coaching richtet sich nach dem, was für dich gerade ansteht.</p>
+                        <p>Eine neue Rolle? Eine offene Entscheidung? Ein Konflikt, der dich bindet? Dein Coaching richtet sich nach dem, was für dich gerade ansteht.</p>
                     </div>
                     <div class="zoom-item reveal">
                         <span class="num">03</span>
@@ -934,7 +1189,7 @@
                                 <p>Ein Anlegemanöver bei Seitenwind zeigt dir, wie du unter Druck kommunizierst. Im Coaching sprichst du anschließend darüber, solange der Eindruck noch frisch ist.</p>
                             </div>
                             <div class="reason reveal">
-                                <h3><span class="num">02</span>Captains unter sich</h3>
+                                <h3><span class="num">02</span>Auf Augenhöhe mit anderen Führungskräften</h3>
                                 <p>Beim offenen Törn teilst du die Yacht mit Führungskräften aus anderen Unternehmen. Mit ihnen redest du über Zweifel, die du im eigenen Haus für dich behältst.</p>
                             </div>
                             <div class="reason reveal">
@@ -981,7 +1236,7 @@
                         <div class="format-body">
                             <span class="badge">Offener Törn</span>
                             <h3>Leadership-Törn</h3>
-                            <p class="for">Für Unternehmerinnen, Unternehmer und Führungskräfte, die Abstand brauchen, um klarer zu sehen.</p>
+                            <p class="for">Für Unternehmerinnen, Unternehmer, Geschäftsführerinnen, Geschäftsführer und Führungskräfte, die Abstand brauchen, um klarer zu sehen.</p>
                             <h4>Der Törn ist für dich, wenn …</h4>
                             <ul class="triggers">
                                 <li>eine Entscheidung seit Monaten darauf wartet, getroffen zu werden.</li>
@@ -990,7 +1245,7 @@
                                 <li>du zwischen Organisation und Mitarbeitenden stehst und selbst kaum noch zu dir kommst.</li>
                             </ul>
                             <div class="format-facts">
-                                <span>Ende September 2027</span>
+                                <span>25. September – 2. Oktober 2027</span>
                                 <span>4 bis 6 Teilnehmende</span>
                                 <span>aus verschiedenen Unternehmen</span>
                             </div>
@@ -1009,6 +1264,8 @@
                                 <li>ein Führungsteam, das nach einer Veränderung wieder zu einem „Wir“ finden soll,</li>
                                 <li>Kolleginnen und Kollegen aus deinem Business-Netzwerk.</li>
                             </ul>
+                            <p class="for">Bei Konflikten im Team begleitet euch Stefanie als Wirtschaftsmediatorin.</p>
+                            <p class="for" style="margin-top: 0;">Du bist in HR oder Geschäftsführung und suchst ein Format für dein Führungsteam? Im Erstgespräch klären wir Ziele, Rahmen und was danach in die Organisation zurückfließt.</p>
                             <h4>Typische Themen für Teams</h4>
                             <div class="tags team-tags"><span>Rollen klären</span><span>Konflikte lösen</span><span>Ein „Wir“ schaffen</span><span>Gemeinsam Kurs setzen</span></div>
                             <div class="format-facts">
@@ -1059,7 +1316,7 @@
                         <span class="dot">2</span>
                         <span class="phase">Vorher</span>
                         <h3>Einzelgespräch</h3>
-                        <p>Mit deinem Coach legst du fest, woran du arbeiten willst und woran du merkst, dass sich etwas verändert hat.</p>
+                        <p>Mit Christian oder Stefanie legst du fest, woran du arbeiten willst und woran du merkst, dass sich etwas verändert hat.</p>
                     </li>
                     <li class="step reveal">
                         <span class="dot">3</span>
@@ -1080,6 +1337,7 @@
                         <p>Einige Wochen später schauen wir gemeinsam auf dein Logbuch: Was ist im Alltag angekommen?</p>
                     </li>
                 </ol>
+                <p class="result reveal">Du gehst mit einer getroffenen Entscheidung oder einem klaren nächsten Schritt von Bord – festgehalten in deinem Logbuch und nach einigen Wochen gemeinsam überprüft.</p>
                 <div class="cta-inline reveal">
                     <p>Lass uns klären, ob ein Törn zu deinem Thema passt.</p>
                     <a href="#kontakt" class="btn btn-navy">Erstgespräch anfragen <span class="arrow" aria-hidden="true">→</span></a>
@@ -1118,7 +1376,7 @@
             <div class="wrap">
                 <span class="kicker">Deine Coaches</span>
                 <h2 id="coaches-title">Die Menschen, die das Boot steuern</h2>
-                <p class="lead">Bei SailingX sind Coaching und Schiffsführung in denselben Händen. Du weißt vorher, mit wem du die Tage an Bord verbringst.</p>
+                <p class="lead">Bei SailingX sind Leadership-Coaching und Schiffsführung in denselben Händen. Du weißt vorher, mit wem du die Tage an Bord verbringst.</p>
                 <div class="coaches-grid">
                     <article class="coach reveal">
                         <div class="avatar" aria-hidden="true">CA</div>
@@ -1130,17 +1388,17 @@
                     </article>
                     <article class="coach reveal">
                         <div class="avatar" aria-hidden="true">SJ</div>
-                        <span class="role">Coach</span>
+                        <span class="role">Coach &amp; Co-Skipperin</span>
                         <h3>Stefanie Jirgal</h3>
-                        <p>Wirtschaftsmediatorin mit Schwerpunkt Kommunikation, Teamentwicklung und Reflexion. Sie hört genau hin, auch auf das, was zwischen den Zeilen steht.</p>
-                        <p>An Bord sorgt sie dafür, dass aus Erlebtem Erkenntnis wird – und dass Spannungen zur Sprache kommen, bevor sie Energie kosten.</p>
+                        <p>Seit über 15 Jahren begleitet sie Organisationen, Führungskräfte und Teams – als Wirtschaftsmediatorin, Teamentwicklerin und Moderatorin von Gruppenprozessen. Sie hört genau hin, auch auf das, was zwischen den Zeilen steht.</p>
+                        <p>An Bord sorgt sie dafür, dass aus Erlebtem Erkenntnis wird – und dass Spannungen zur Sprache kommen, bevor sie sich festsetzen.</p>
                         <div class="tags"><span>Kommunikation</span><span>Konfliktlösung</span><span>Teamentwicklung</span><span>Reflexion</span></div>
                     </article>
                     <article class="coach pool reveal">
                         <div class="avatar" aria-hidden="true">+</div>
                         <span class="role">Crew nach Bedarf</span>
                         <h3>Die passende Crew für euer Thema</h3>
-                        <p>Für Teamtörns holen wir bei Bedarf weitere Trainerinnen und Trainer aus dem LeadingX-Netzwerk an Bord – je nachdem, was euer Team gerade braucht.</p>
+                        <p>Christian und Stefanie leiten jeden Törn gemeinsam. Für größere Teamtörns oder konkrete thematische Anliegen ergänzen wir die Crew bei Bedarf um Trainerinnen und Trainer aus dem LeadingX-Netzwerk.</p>
                         <div class="tags"><span>LeadingX-Netzwerk</span><span>Teamtörns</span></div>
                     </article>
                 </div>
@@ -1194,9 +1452,9 @@
                     <div class="date-card open reveal">
                         <span class="badge">Offener Törn</span>
                         <h3>Nächster Termin</h3>
-                        <p class="when">Letzte Septemberwoche 2027</p>
+                        <p class="when">25. September – 2. Oktober 2027</p>
                         <p>Ab Marina Kaštela, Kroatien. Vier bis sechs Teilnehmende aus unterschiedlichen Unternehmen, die an ihren eigenen Themen arbeiten. Die Plätze vergeben wir nach dem Erstgespräch.</p>
-                        <a href="mailto:office@sailingx.at?subject=Anfrage%20offener%20T%C3%B6rn%20September%202027" class="btn btn-gold">Platz anfragen <span class="arrow" aria-hidden="true">→</span></a>
+                        <a href="mailto:office@sailingx.at?subject=Anfrage%20offener%20T%C3%B6rn%2025.9.%E2%80%932.10.2027" class="btn btn-gold">Platz anfragen <span class="arrow" aria-hidden="true">→</span></a>
                     </div>
                     <div class="date-card reveal">
                         <span class="badge">Individuell</span>
@@ -1220,7 +1478,7 @@
                             <li>Coaching und Schiffsführung</li>
                             <li>Individuell gewünschte Leistungen</li>
                         </ul>
-                        <p class="note">Weil wir mit höchstens sechs Teilnehmenden segeln, ist der Rahmen persönlich – und die Kosten verteilen sich auf eine kleine Crew. Nach dem Erstgespräch bekommst du eine Aufstellung, die genau zu deiner Anfrage passt.</p>
+                        <p class="note">Weil wir mit höchstens sechs Teilnehmenden segeln, ist der Rahmen persönlich. Nach dem Erstgespräch bekommst du eine Kostenaufstellung, die genau zu deiner Anfrage passt.</p>
                     </div>
                 </div>
 
@@ -1232,7 +1490,7 @@
                         <div><dt>Yacht</dt><dd>Moderne Segelyachten (45–56 Fuß) mit Doppelkabinen</dd></div>
                         <div><dt>Crew</dt><dd>4 bis 6 Teilnehmende plus Coaches</dd></div>
                         <div><dt>Segelkenntnisse</dt><dd>Keine nötig – nur die Bereitschaft, mitzuarbeiten</dd></div>
-                        <div><dt>Verpflegung</dt><dd>Kroatische Küche und Bordküche. Abgenommen hat dabei noch niemand.</dd></div>
+                        <div><dt>Verpflegung</dt><dd>Gemeinsam kochen an Bord, abends teilweise kroatische Küche an Land.</dd></div>
                     </dl>
                 </div>
             </div>
@@ -1257,12 +1515,20 @@
                         <div class="answer"><p>Die Bereitschaft, mitzuarbeiten und dich einzulassen: auf dein Thema, auf das Coaching und auf das Leben an Bord. SailingX ist keine Woche zum Zurücklehnen. Wer vor allem Sonne an Deck sucht, ist auf einem Charterurlaub besser aufgehoben.</p></div>
                     </details>
                     <details>
+                        <summary>Bleibt, was ich an Bord erzähle, an Bord?</summary>
+                        <div class="answer"><p>Ja. Was du im Coaching und in den Gesprächen an Bord teilst, bleibt vertraulich. Das gilt für uns als Coaches und ist eine Vereinbarung, die die ganze Crew am ersten Tag gemeinsam trifft. Bei Teamtörns klären wir vorab mit allen, was in die Organisation zurückfließt und was nicht.</p></div>
+                    </details>
+                    <details>
+                        <summary>Kann ich zwischendurch fürs Büro erreichbar sein?</summary>
+                        <div class="answer"><p>Wir legen die Handys für den Törn bewusst zur Seite und vereinbaren fixe Fenster für Erreichbarkeit. Aus Sicherheitsgründen sind wir an Bord natürlich immer erreichbar unter einer zentralen Telefonnummer.</p></div>
+                    </details>
+                    <details>
                         <summary>Was ist, wenn ich seekrank werde?</summary>
                         <div class="answer"><p>Sprich es im Erstgespräch an, dann planen wir es mit ein. Wir segeln wetterabhängig, die Etappen passen wir der Crew an, und die kroatische Küste bietet viele geschützte Buchten. Gegen Seekrankheit gibt es außerdem bewährte Mittel und einfache Verhaltensregeln, die wir dir vor dem Törn mitgeben.</p></div>
                     </details>
                     <details>
                         <summary>Wie sicher ist das?</summary>
-                        <div class="answer"><p>Sicherheit hat an Bord Vorrang vor jedem Programmpunkt. Zu Beginn bekommst du eine Sicherheitseinweisung, Rettungswesten sind für alle an Bord. Wir segeln nur bei passenden Bedingungen und entscheiden jeden Tag neu, welche Route sinnvoll ist.</p></div>
+                        <div class="answer"><p>Sicherheit hat an Bord Vorrang vor jedem Programmpunkt. Zu Beginn bekommst du eine Sicherheitseinweisung, Rettungswesten sind für alle an Bord. Wir segeln nur bei passenden Bedingungen und entscheiden jeden Tag neu, welche Route sinnvoll ist. Christian ist Skipper mit Befähigungsausweis FB3 und 15 Jahren Erfahrung in der Adria.</p></div>
                     </details>
                     <details>
                         <summary>Wo schlafe ich – und mit wem?</summary>
@@ -1274,7 +1540,7 @@
                     </details>
                     <details>
                         <summary>Was passiert, wenn es an Bord Spannungen gibt?</summary>
-                        <div class="answer"><p>Dann sprechen wir sie an. Wo Menschen auf engem Raum zusammenleben, entstehen Reibungen – das ist normal und oft sogar wertvolles Material für das Coaching. Mit einer Wirtschaftsmediatorin an Bord bleiben Konflikte nicht lange unausgesprochen.</p></div>
+                        <div class="answer"><p>Dann sprechen wir sie an. Wo Menschen auf engem Raum zusammenleben, entstehen Reibungen – das ist normal und oft sogar wertvolles Material für das Coaching. Mit Stefanie Jirgal ist eine erfahrene Wirtschaftsmediatorin an Bord. Konflikte bleiben nicht lange unausgesprochen.</p></div>
                     </details>
                     <details>
                         <summary>Wie komme ich zur Yacht?</summary>
@@ -1285,8 +1551,16 @@
                         <div class="answer"><p>Das hängt von Dauer, Termin, Crewgröße und den gewünschten Leistungen ab. Nach dem Erstgespräch bekommst du eine individuelle Aufstellung. <a href="#termine" class="text-link">Mehr zur Investition</a></p></div>
                     </details>
                     <details>
+                        <summary>Kann mein Unternehmen den Törn bezahlen – und was gilt bei Absage?</summary>
+                        <div class="answer"><p>Eine Verrechnung an ein Unternehmen ist möglich. Die aktuellen Konditionen und Stornobedingungen übermitteln wir gerne nach dem Erstgespräch.</p></div>
+                    </details>
+                    <details>
                         <summary>Kann ich mit meinem Team kommen?</summary>
                         <div class="answer"><p>Ja. Für Führungsteams, Vorstände oder Gruppen aus deinem Netzwerk stellen wir einen eigenen Törn mit eigenem Termin zusammen – inklusive Themen, die euch als Team gerade beschäftigen. <a href="#formate" class="text-link">Zum eigenen Törn</a></p></div>
+                    </details>
+                    <details>
+                        <summary>Ist ein Teamtörn dasselbe wie ein Teambuilding-Segeltörn?</summary>
+                        <div class="answer"><p>Nein. Beim klassischen Teambuilding steht das gemeinsame Erlebnis im Vordergrund. Bei SailingX arbeitet ihr an euren echten Themen – Rollen, Konflikte, gemeinsame Ziele –, begleitet von zwei Coaches. Das Segeln liefert die Situationen, das Coaching macht daraus Veränderung.</p></div>
                     </details>
                 </div>
             </div>
@@ -1299,7 +1573,8 @@
                 <h2 id="kontakt-title">Lass uns klären, ob SailingX zu dir passt.</h2>
                 <p>Im Erstgespräch sprechen wir über dein Anliegen, das passende Format und mögliche Termine. Unverbindlich – und ehrlich, wenn es nicht passt.</p>
                 <a href="mailto:office@sailingx.at?subject=Erstgespr%C3%A4ch%20SailingX" class="btn btn-gold">Erstgespräch anfragen <span class="arrow" aria-hidden="true">→</span></a>
-                <p class="alt">oder direkt an <a href="mailto:office@sailingx.at">office@sailingx.at</a></p>
+                <span class="cta-note">30 Minuten · telefonisch oder per Video · kostenlos und unverbindlich</span>
+                <p class="alt">Wir melden uns innerhalb von 2 Werktagen persönlich bei dir.<br>Oder schreib direkt an <a href="mailto:office@sailingx.at">office@sailingx.at</a></p>
                 <p class="claim">Nimm das Steuer selbst in die Hand.</p>
             </div>
         </section>
