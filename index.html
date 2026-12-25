@@ -954,6 +954,8 @@
         .footer-links a { color: rgba(255,255,255,.85); text-decoration: none; }
         .footer-links a:hover { color: var(--white); text-decoration: underline; }
         .footer-bottom { padding-top: 26px; display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; font-size: .85rem; }
+        .ssl-seal { display: flex; justify-content: center; padding-top: 24px; }
+        .ssl-seal img { width: 90px; height: auto; }
 
         /* Mobile CTA */
         .mobile-cta { display: none; }
@@ -1597,6 +1599,13 @@
             <div class="footer-bottom">
                 <span>© 2026 SailingX – ein Programm von LeadingX</span>
                 <span><a href="impressum.html" style="color: inherit;">Impressum</a> · <a href="datenschutz.html" style="color: inherit;">Datenschutz</a></span>
+            </div>
+            <div class="ssl-seal">
+                <a href="https://www.checkdomain.de/unternehmen/garantie/ssl/popup/"
+                   onclick="window.open(this.href + '?host=' + window.location.host,'','height=600,width=560,scrollbars=yes'); return false;"
+                   target="_blank" rel="noopener" title="SSL-Zertifikat prüfen">
+                    <img src="https://www.checkdomain.de/assets/bundles/web/app/widget/seal/img/ssl_certificate/de/150x150.png" alt="SSL-Zertifikat" width="150" height="150" loading="lazy">
+                </a>
             </div>
         </div>
     </footer>
